@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فندق شارع الحج — مكة</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;700;800&family=Montserrat:wght@400;500;700;800&display=swap">
+<style>
+/* VOICE: a confident development prospectus — calm, precise, hospitable
+   IDEA: the hotel's own approved façade sheet: navy glass towers on a sand-stone podium
+   PICTURE: full-bleed 3D concept render in the hero, then the route map as the second picture
+   COLOUR and TYPE: navy glass #12284a dominant, Makkah sand ground, gold trim accent; Reem Kufi / Marcellus heads, Plex Arabic / Inter body
+   LAYOUT: hero band, figures strip, location (map + live distance comparison), programme & scope, gallery, contact */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1526);--sand:light-dark(#f5efe3,#131f36);--ink:light-dark(#1b2230,#e8ecf3);--mute:light-dark(#4a5263,#a9b4c7);--navy:light-dark(#12284a,#9cc3ff);--navyf:#12284a;--gold:light-dark(#9a7615,#e2bf5c);--line:light-dark(#e2dacb,#26344f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 'Noto Kufi Arabic','Montserrat',system-ui,sans-serif;overflow-x:clip}
+html[lang=en] body{font-family:'Montserrat','Noto Kufi Arabic',system-ui,sans-serif;line-height:1.65}
+h1,h2,h3{font-family:'Noto Kufi Arabic','Montserrat',sans-serif;font-weight:800;line-height:1.45;text-wrap:balance;margin:0;color:var(--navy);letter-spacing:0}
+h3{font-weight:700}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] h3{font-family:'Montserrat','Noto Kufi Arabic',sans-serif;line-height:1.2}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:10px max(5vw,16px);flex-wrap:wrap}
+nav .links{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
+nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--gold)}
+.brand{font-family:'Noto Kufi Arabic','Montserrat',sans-serif;font-size:19px;color:var(--navy);font-weight:800;white-space:nowrap}
+button{font:inherit;cursor:pointer;min-height:44px;padding:8px 16px;border:1px solid var(--navy);background:transparent;color:var(--navy);border-radius:4px}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button[aria-pressed=true]{background:var(--navy);color:var(--bg)}
+.hero{background:#0d1d36;color:#fff}
+.hero .pic{display:block;width:100%;height:clamp(260px,52vw,560px);object-fit:cover;object-position:50% 30%}
+.hero .in{max-width:1240px;margin:0 auto;padding:clamp(24px,4vw,44px) max(5vw,16px);display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:end}
+.hero h1{color:#fff;font-size:clamp(30px,4.6vw,52px)}
+.hero p{font-size:clamp(16px,1.6vw,19px);max-width:60ch;margin:12px 0 0;color:#dbe5f3}
+.hero .meta{display:flex;flex-direction:column;gap:10px;align-items:flex-start;font-size:15px;color:#c9d6ea}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+.tag{display:inline-block;background:#e2bf5c;color:#12284a;padding:6px 14px;font-size:14px;font-weight:700}
+.figs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.fig1{border-top:3px solid var(--gold);padding-top:10px}
+.fig1 b{display:block;font-family:'Montserrat',sans-serif;font-weight:800;font-size:clamp(24px,2.6vw,34px);color:var(--navy);line-height:1.2;white-space:nowrap}
+.fig1 span{display:block;font-size:14px;color:var(--mute);line-height:1.5;margin-top:4px}
+.sand{background:var(--sand)}
+.two{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:start}
+.mapbox{border:1px solid var(--line);background:#f4efe6}
+.mapbox img{width:100%;display:block}
+.legend{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px 16px;font-size:14px;margin-top:14px;line-height:1.5}
+.legend div{display:flex;align-items:center;gap:8px}
+.legend i{flex:none;font-style:normal;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;color:#fff;font-size:12px;font-weight:700;font-family:Montserrat,sans-serif}
+.ctrl{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.bars{display:flex;flex-direction:column;gap:10px}
+.bar{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr) 6.5em;gap:12px;align-items:center;font-size:14px;line-height:1.4}
+.bar .t{height:14px;background:color-mix(in srgb,var(--navy) 12%,transparent);border-radius:7px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:var(--navy);border-radius:7px;transition:width .5s ease}
+.bar .v{white-space:nowrap;text-align:end;font-weight:700;color:var(--navy)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{background:var(--navyf);color:#fff;text-align:start;padding:10px;font-weight:600}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.6}
+td.num{text-align:center;white-space:nowrap}
+td.via{font-size:13px;color:var(--mute);line-height:1.7}
+td.num{font-family:Montserrat,sans-serif}
+.prog #prog>div{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:16px;padding:10px 0;border-bottom:1px solid var(--line);line-height:1.6}
+.prog #prog span{color:var(--mute)}
+[hidden]{display:none!important}
+.prog b{color:var(--navy)}
+ul.chk{list-style:none;padding:0;margin:8px 0 22px;display:grid;gap:8px;line-height:1.6}
+ul.chk li{display:flex;gap:8px}
+ul.chk li::before{content:"■";flex:none}
+ul.done li::before{color:#2f855a}ul.rem li::before{color:var(--gold)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.gal figure{margin:0}.gal img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.gal figure:first-child{grid-column:span 2;grid-row:span 2}.gal figure:first-child img{aspect-ratio:auto;height:100%}
+figcaption{font-size:13px;color:var(--mute);padding-top:4px}
+.contact{background:var(--navyf);color:#fff}
+.contact h2{color:#e2bf5c}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:center}
+.cgrid a{color:#fff;font-weight:700}
+.ltr{direction:ltr;unicode-bidi:embed}
+.qr{background:#fff;padding:8px;width:150px}
+.note{font-size:13px;color:var(--mute)}
+.scroll{overflow-x:auto}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+@media(max-width:900px){.figs{grid-template-columns:repeat(3,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{grid-template-columns:minmax(0,1fr) 6em}.bar .n{grid-column:1/-1;font-weight:700}.prog #prog>div{grid-template-columns:minmax(0,1fr);gap:2px}.gal{grid-template-columns:minmax(0,1fr)}.gal figure:first-child{grid-column:auto}.cgrid{grid-template-columns:minmax(0,1fr)}
+ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}}
+
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0}
+.kpi div{background:var(--bg);border:1px solid var(--line);padding:16px}
+.kpi b{display:block;font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(22px,2.4vw,30px);color:var(--navy);line-height:1.2}
+.kpi span{font-size:14px;color:var(--mute)}
+.kpi small{display:block;font-size:13px;color:var(--mute);font-family:Montserrat,sans-serif;margin-top:2px}
+.prow{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) 4em;gap:12px;align-items:center;font-size:14px;padding:6px 0}
+.pbar{height:12px;background:color-mix(in srgb,var(--gold) 18%,transparent);border-radius:6px;overflow:hidden}
+.pbar i{display:block;height:100%;background:#2f855a}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 20px;background:var(--navyf);color:#fff;text-decoration:none;border-radius:4px;font-weight:700;border:0}
+.btn.alt{background:transparent;color:var(--navy);border:1px solid var(--navy)}
+.btn:hover{opacity:.9}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.inv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.inv>div{border-top:3px solid var(--gold);padding-top:12px}
+.inv b{display:block;font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(20px,2.2vw,28px);color:var(--navy);line-height:1.25}
+.callout{margin-top:24px;background:var(--navyf);color:#fff;padding:22px 24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+.callout .big{font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(40px,6vw,64px);color:#e2bf5c;line-height:1}
+.callout p{margin:0;font-size:17px;line-height:1.8}
+.view[hidden]{display:none}
+.vhead{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.tools input{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:4px;min-width:min(260px,100%)}
+details.div{border:1px solid var(--line);margin-bottom:10px;background:var(--bg)}
+details.div summary{cursor:pointer;padding:14px 16px;font-weight:700;color:var(--navy);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;list-style:none}
+details.div summary::-webkit-details-marker{display:none}
+details.div summary::before{content:"▸";margin-inline-end:8px;transition:transform .2s}
+details.div[open] summary::before{transform:rotate(90deg)}
+details.div summary small{font-weight:500;color:var(--mute)}
+.qt td.num{font-size:14px}
+.qt td.d{color:#2f855a;font-weight:700}.qt td.r{color:var(--gold);font-weight:700}
+.lic{max-width:820px;margin:0 auto}
+.lic img{width:100%;border:1px solid var(--line);display:block;background:#fff}
+.lfacts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 20px;font-size:15px;margin:18px 0}
+.lfacts div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:6px 0}
+.msg{font-size:14px;color:var(--mute);min-height:1.5em}
+@media(max-width:900px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}.inv{grid-template-columns:minmax(0,1fr)}.callout{grid-template-columns:minmax(0,1fr)}.lfacts{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.prow{grid-template-columns:minmax(0,1fr) 3.5em}.prow .pbar{grid-column:1/-1;grid-row:2}}
+
+.plans{display:grid;grid-template-columns:minmax(0,17em) minmax(0,1fr);gap:20px;align-items:start}
+.slist{display:flex;flex-direction:column;gap:6px;max-height:75vh;overflow:auto;padding-inline-end:4px}
+.slist button{text-align:start;display:flex;gap:10px;align-items:center;border-color:var(--line);color:var(--ink);width:100%}
+.slist button b{font-family:Montserrat,sans-serif;color:var(--gold);min-width:1.6em}
+.slist button[aria-pressed=true]{background:var(--navyf);color:#fff;border-color:var(--navyf)}
+.slist button[aria-pressed=true] b{color:#e2bf5c}
+.viewer{border:1px solid var(--line);background:#fff;overflow:auto;max-height:80vh;cursor:zoom-in}
+.viewer img{display:block;width:100%;height:auto}
+.viewer.z{cursor:zoom-out}.viewer.z img{width:220%;max-width:none}
+.vbar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:10px}
+.vbar h3{font-size:20px}
+@media(max-width:800px){.plans{grid-template-columns:minmax(0,1fr)}.slist{flex-direction:row;overflow-x:auto;max-height:none}.slist button{width:auto;flex:none}}
+
+.mnav{display:none}
+.fab{display:none}
+@media(max-width:760px){
+ nav .links{display:none}
+ nav .wrap{padding:8px 16px;flex-wrap:nowrap}
+ nav button#lang{min-height:40px;padding:6px 12px;font-size:14px}
+ body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+ .mnav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;top:auto;inset-inline:0;bottom:0;z-index:20;background:var(--bg);backdrop-filter:none;border-bottom:0;border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.08)}
+ .mnav a{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:52px;justify-content:center;color:var(--mute);text-decoration:none;font-size:11.5px;line-height:1.3}
+ .mnav a svg{width:22px;height:22px}
+ .mnav a.on{color:var(--navy);font-weight:700}
+ .fab{display:grid;place-items:center;position:fixed;inset-inline-end:14px;bottom:calc(80px + env(safe-area-inset-bottom));z-index:21;width:54px;height:54px;border-radius:50%;background:#1f9d55;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+ .fab svg{width:28px;height:28px}
+ .hero .pic{height:240px}
+ .band{padding:28px 16px}
+ .acts .btn{width:100%;justify-content:center}
+ .viewer{max-height:62vh}
+ .vhead .btn{padding:8px 14px}
+ .callout{padding:18px}
+}
+
+.plan-terms{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:16px 0 24px}
+.plan-terms div{background:var(--sand);padding:14px;border-top:3px solid var(--gold)}
+.plan-terms b{display:block;font-family:Montserrat,sans-serif;font-weight:800;font-size:clamp(18px,2vw,24px);color:var(--navy);line-height:1.3}
+.plan-terms span{font-size:13px;color:var(--mute)}
+.ctrls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 22px;background:var(--sand);padding:18px;margin-bottom:22px}
+.ctrls label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700;color:var(--navy)}
+.ctrls output{font-family:Montserrat,sans-serif;color:var(--gold);font-weight:800}
+.ctrls input[type=range]{width:100%;accent-color:#12284a;min-height:28px}
+.ctrls select{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:4px}
+.cmp{width:100%;border-collapse:collapse;font-size:15px}
+.cmp td,.cmp th{padding:10px;border-bottom:1px solid var(--line)}
+.cmp td.v{text-align:center;font-family:Montserrat,sans-serif;font-weight:700;color:var(--navy);white-space:nowrap}
+.cmp tr.hl td{background:color-mix(in srgb,var(--gold) 14%,transparent)}
+.chartbox{position:relative;height:320px;direction:ltr;border:1px solid var(--line);background:var(--bg);margin:10px 0 6px}
+.chartbox svg{position:absolute;inset:0;width:100%;height:100%}
+.leg{display:flex;gap:18px;font-size:14px;flex-wrap:wrap}.leg i{display:inline-block;width:18px;height:4px;margin-inline-end:6px;vertical-align:middle}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.yr td{font-family:Montserrat,sans-serif;font-size:13px;text-align:center;white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+.yr td:first-child{font-family:inherit;text-align:start;font-weight:700;white-space:normal;direction:inherit}
+.src{font-size:13px;color:var(--mute);line-height:1.8}
+.src li{margin-bottom:4px}
+.banner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--navyf);color:#fff;padding:16px 20px;margin-bottom:18px}
+.banner b{font-size:18px}.banner .btn{background:#e2bf5c;color:#12284a}.banner .btn.alt{background:transparent;color:#fff;border:1px solid #fff}
+@media(max-width:900px){.plan-terms{grid-template-columns:repeat(2,minmax(0,1fr))}.ctrls{grid-template-columns:minmax(0,1fr)}.split{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.bar .t i{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><div class="brand" data-ar="فندق شارع الحج" data-en="Al-Hajj Street Hotel">فندق شارع الحج</div>
+<div class="links scroll"><a href="#location" data-ar="الموقع" data-en="Location">الموقع</a><a href="#project" data-ar="المشروع" data-en="Project">المشروع</a><a href="#quantities" data-ar="الكميات" data-en="Quantities">الكميات</a><a href="#invest" data-ar="الاستثمار" data-en="Investment">الاستثمار</a><a href="#plan" data-ar="الخطة الاستثمارية" data-en="Investment plan">الخطة الاستثمارية</a><a href="#plans" data-ar="المخططات" data-en="Drawings">المخططات</a><a href="#license" data-ar="رخصة البناء" data-en="Permit">رخصة البناء</a><a href="#gallery" data-ar="التصاميم" data-en="Renders">التصاميم</a><a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a></div>
+<button id="lang" type="button" aria-label="Switch language">English</button></div></nav>
+
+<span id="top"></span><div id="v-main" class="view">
+<header class="hero"><img class="pic" src="img/render_day.jpg" alt="Conceptual 3D view of the hotel">
+<div class="in"><div><div style="color:#e2bf5c;font-weight:700;font-size:16px;margin-bottom:4px" data-ar="مكة المكرمة" data-en="Makkah">مكة المكرمة</div><h1 data-ar="فندق شارع الحج" data-en="Al-Hajj Street Hotel">فندق شارع الحج</h1>
+<p data-ar="مبنى فندقي من 19 مستوى بهيكل خرساني مكتمل، جاهز لمرحلة التشطيب والتشغيل، على شارع الحج بحي وادي جليل." data-en="A 19-level hotel building with its concrete frame complete, ready for fit-out and operation, on Al-Hajj Street in Wadi Jalil.">مبنى فندقي من 19 مستوى بهيكل خرساني مكتمل، جاهز لمرحلة التشطيب والتشغيل، على شارع الحج بحي وادي جليل.</p></div>
+<div class="meta"><a class="ltr" href="https://www.google.com/maps/search/?api=1&amp;query=21.456667,39.845500" style="color:#fff;font-weight:700;text-decoration:underline;text-underline-offset:4px">21°27'24.0"N  39°50'43.8"E</a>
+<span data-ar="شارع الحج — حي وادي جليل" data-en="Al-Hajj Street — Wadi Jalil">شارع الحج — حي وادي جليل</span></div></div></header>
+
+<section class="band"><div class="wrap figs">
+<div class="fig1"><b>297</b><span data-ar="غرفة فندقية" data-en="hotel rooms">غرفة فندقية</span></div>
+<div class="fig1"><b>29,755</b><span data-ar="م² مسطحات بناء" data-en="m² built-up area">م² مسطحات بناء</span></div>
+<div class="fig1"><b>19</b><span data-ar="مستوى" data-en="levels">مستوى</span></div>
+<div class="fig1"><b>77</b><span data-ar="موقف سيارات" data-en="parking bays">موقف سيارات</span></div>
+<div class="fig1"><b>2,400</b><span data-ar="م² أرض بواجهتين" data-en="m² plot, two frontages">م² أرض بواجهتين</span></div>
+<div class="fig1"><b>100%</b><span data-ar="الهيكل الخرساني منفّذ" data-en="concrete frame complete">الهيكل الخرساني منفّذ</span></div>
+</div></section>
+
+<section id="location" class="band sand"><div class="wrap">
+<h2 data-ar="الموقع ومقارنة المسافات" data-en="Location and distance comparison" style="font-size:clamp(30px,4vw,44px)">الموقع ومقارنة المسافات</h2>
+<p class="note" data-ar="4.3 كم خط مستقيم من المسجد الحرام، و1.5 كم من جبل النور، وعلى بُعد 6 دقائق من ميقات التنعيم." data-en="4.3 km straight-line from Masjid Al-Haram, 1.5 km from Jabal Al-Nour, and 6 minutes from the Al-Taneem miqat.">4.3 كم خط مستقيم من المسجد الحرام، و1.5 كم من جبل النور، وعلى بُعد 6 دقائق من ميقات التنعيم.</p>
+<div class="two" style="margin-top:18px">
+<div><div class="mapbox"><img src="img/routes_map.svg" alt="Route map from the hotel to Makkah landmarks"></div><div class="legend" id="legend"></div></div>
+<div>
+<p style="margin:0 0 14px"><a class="btn alt ltr" href="https://www.google.com/maps/search/?api=1&amp;query=21.456667,39.845500">21°27'24.0"N 39°50'43.8"E ↗</a></p>
+<h3 data-ar="المسافة إلى كل معلم" data-en="Distance to each landmark" style="font-size:24px">المسافة إلى كل معلم</h3>
+<div class="ctrl" role="group" aria-label="Measure">
+<button type="button" id="mRoad" aria-pressed="true" data-ar="بالسيارة" data-en="By car">بالسيارة</button>
+<button type="button" id="mAir" aria-pressed="false" data-ar="خط مستقيم" data-en="Straight line">خط مستقيم</button>
+<button type="button" id="mTime" aria-pressed="false" data-ar="الزمن" data-en="Time">الزمن</button></div>
+<div class="bars" id="bars"></div>
+<p class="note" style="margin-top:14px" data-ar="المسارات والأزمنة محسوبة بمحرك توجيه OpenStreetMap في الظروف العادية، وتتغير في مواسم الحج والعمرة ومع إغلاقات المنطقة المركزية." data-en="Routes and times are computed with OpenStreetMap routing under normal traffic; they change during Hajj/Umrah peaks and central-area closures.">المسارات والأزمنة محسوبة بمحرك توجيه OpenStreetMap في الظروف العادية، وتتغير في مواسم الحج والعمرة ومع إغلاقات المنطقة المركزية.</p>
+</div></div>
+<h3 data-ar="المسارات التفصيلية" data-en="Detailed routes" style="font-size:24px;margin:28px 0 12px">المسارات التفصيلية</h3>
+<div class="scroll"><table class="stack" id="tbl"><thead><tr><th>#</th><th data-ar="الوجهة" data-en="Destination">الوجهة</th><th data-ar="خط مستقيم (كم)" data-en="Straight (km)">خط مستقيم (كم)</th><th data-ar="بالسيارة (كم)" data-en="By car (km)">بالسيارة (كم)</th><th data-ar="الزمن (د)" data-en="Time (min)">الزمن (د)</th><th data-ar="المسار" data-en="Route">المسار</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+<section id="project" class="band"><div class="wrap two">
+<div class="prog"><h2 data-ar="البرنامج المعماري" data-en="Architectural programme" style="font-size:32px;margin-bottom:10px">البرنامج المعماري</h2><div id="prog"></div></div>
+<div><h2 data-ar="حالة المشروع ونطاق الاستكمال" data-en="Status and completion scope" style="font-size:32px;margin-bottom:10px">حالة المشروع ونطاق الاستكمال</h2>
+<h3 style="font-size:19px;color:#2f855a" data-ar="منفّذ" data-en="Completed">منفّذ</h3><ul class="chk done" id="done"></ul>
+<h3 style="font-size:19px;color:var(--gold)" data-ar="متبقٍّ للاستكمال" data-en="Remaining to complete">متبقٍّ للاستكمال</h3><ul class="chk rem" id="rem"></ul>
+<div class="acts"><a class="btn" href="#plans" data-ar="قائمة المخططات المعمارية (16 لوحة)" data-en="Architectural drawings list (16 sheets)">قائمة المخططات المعمارية (16 لوحة)</a><a class="btn alt" href="#boq" data-ar="جداول الكميات" data-en="Quantity tables">جداول الكميات</a></div></div>
+</div></section>
+
+<section id="quantities" class="band sand"><div class="wrap">
+<h2 data-ar="كميات الأعمال المنجزة والمتبقية" data-en="Completed and remaining work quantities" style="font-size:clamp(28px,3.6vw,40px)">كميات الأعمال المنجزة والمتبقية</h2>
+<p class="note" data-ar="حصر تفصيلي من المخططات المعتمدة ورخصة البناء، ونسب الإنجاز مقدّرة من زيارة الموقع (فيديوهات 18/11/2026)." data-en="Detailed take-off from the approved drawings and building permit; completion ratios estimated from the site visit (videos of 18/11/2026).">حصر تفصيلي من المخططات المعتمدة ورخصة البناء، ونسب الإنجاز مقدّرة من زيارة الموقع (فيديوهات 18/11/2026).</p>
+<div class="kpi">
+<div><b class="ltr" style="text-align:start">13,390 m³</b><span data-ar="خرسانة مسلحة منفّذة (تقدير)" data-en="RC concrete completed (est.)">خرسانة مسلحة منفّذة (تقدير)</span></div>
+<div><b id="k-blk"></b><span data-ar="بلوك منفّذ من الإجمالي" data-en="blockwork completed of total">بلوك منفّذ من الإجمالي</span></div>
+<div><b id="k-pls"></b><span data-ar="لياسة داخلية منفّذة من الإجمالي" data-en="internal plaster completed of total">لياسة داخلية منفّذة من الإجمالي</span></div>
+<div><b id="k-items"></b><span data-ar="بنداً متبقياً في 12 قسماً" data-en="remaining items in 12 divisions">بنداً متبقياً في 12 قسماً</span></div>
+</div>
+<h3 data-ar="نسبة الإنجاز حسب مجموعة الأعمال" data-en="Completion by work group" style="font-size:20px;margin:8px 0">نسبة الإنجاز حسب مجموعة الأعمال</h3>
+<div id="prog-bars"></div>
+<div class="acts"><a class="btn" href="https://docs.google.com/spreadsheets/d/1lvyqVvFIsc1jlf_BusIe0OX6P_PmkvU0/edit?usp=sharing" target="_blank" rel="noopener"  data-ar="فتح ملف POQ (Excel) ↗" data-en="Open POQ file (Excel) ↗">فتح ملف POQ (Excel) ↗</a><a class="btn" href="#boq" data-ar="فتح جداول الكميات التفصيلية ←" data-en="Open detailed quantity tables →">فتح جداول الكميات التفصيلية ←</a><a class="btn alt" href="#plans" data-ar="استعراض المخططات المعمارية" data-en="Browse architectural drawings">استعراض المخططات المعمارية</a><a class="btn alt" href="#license" data-ar="عرض رخصة البناء" data-en="View building permit">عرض رخصة البناء</a></div>
+</div></section>
+
+<section id="invest" class="band"><div class="wrap">
+<h2 data-ar="معلومات الاستثمار" data-en="Investment information" style="font-size:clamp(28px,3.6vw,40px);margin-bottom:18px">معلومات الاستثمار</h2>
+<div class="inv">
+<div><b data-ar="استثمار وتشغيل فندق" data-en="Hotel investment & operation">استثمار وتشغيل فندق</b><span class="note" data-ar="297 غرفة (≈ 891 سريراً)، محلان تجاريان على شارع الحج، مطعم ومطبخ مركزي، مصلى، و77 موقفاً." data-en="297 rooms (≈ 891 beds), two retail shops on Al-Hajj Street, restaurant & central kitchen, prayer hall and 77 parking bays.">297 غرفة (≈ 891 سريراً)، محلان تجاريان على شارع الحج، مطعم ومطبخ مركزي، مصلى، و77 موقفاً.</span></div>
+<div><b data-ar="35.1 – 61.3 مليون ر.س" data-en="SAR 35.1 – 61.3 million">35.1 – 61.3 مليون ر.س</b><span class="note" data-ar="التكلفة التقديرية لاستكمال المبنى قبل الضريبة: بالتنفيذ المباشر ← عبر مقاول رئيسي." data-en="Estimated cost to complete before VAT: direct execution → via a main contractor.">التكلفة التقديرية لاستكمال المبنى قبل الضريبة: بالتنفيذ المباشر ← عبر مقاول رئيسي.</span></div>
+<div><b data-ar="118 – 206 ألف ر.س / غرفة" data-en="SAR 118k – 206k per room">118 – 206 ألف ر.س / غرفة</b><span class="note" data-ar="تكلفة الاستكمال لكل غرفة شاملة التشطيبات والأنظمة والأثاث." data-en="Completion cost per room including finishes, systems and furniture.">تكلفة الاستكمال لكل غرفة شاملة التشطيبات والأنظمة والأثاث.</span></div>
+<div><b data-ar="الهيكل جاهز" data-en="Frame in place">الهيكل جاهز</b><span class="note" data-ar="الهيكل الخرساني مكتمل لكل الأدوار، ما يختصر مدة الوصول للتشغيل." data-en="The concrete frame is complete on every floor, shortening the time to opening.">الهيكل الخرساني مكتمل لكل الأدوار، ما يختصر مدة الوصول للتشغيل.</span></div>
+<div><b data-ar="20 سنة" data-en="20 years">20 سنة</b><span class="note" data-ar="مدة العقد الأساسية؛ أول سنتين للتشطيب بدون إيجار، ثم إيجار سنوي 2 – 2.5 مليون ر.س للمالك." data-en="Base term; first two years rent-free for fit-out, then an annual rent of SAR 2–2.5 million to the owner.">مدة العقد الأساسية؛ أول سنتين للتشطيب بدون إيجار، ثم إيجار سنوي 2 – 2.5 مليون ر.س للمالك.</span></div>
+<div><b data-ar="≈ 1,410 م² و32 غرفة" data-en="≈ 1,410 m² & 32 rooms">≈ 1,410 م² و32 غرفة</b><span class="note" data-ar="مساحة وسعة كل دور متكرر حسب المخطط المعتمد." data-en="Area and capacity of each typical floor per the approved plan.">مساحة وسعة كل دور متكرر حسب المخطط المعتمد.</span></div>
+</div>
+<div class="callout"><div class="big" data-ar="30 سنة" data-en="30 yrs">30 سنة</div>
+<p data-ar="في حال أتمّ المستثمر بناء الأدوار الإضافية المسموحة (5 أدوار)، تُمدَّد مدة الاستثمار إلى 30 سنة، ليصبح إجمالي أدوار المبنى 22 دوراً بدلاً من 17." data-en="If the investor builds the 5 additional permitted floors, the investment term is extended to 30 years, taking the building from 17 to 22 floors.">في حال أتمّ المستثمر بناء الأدوار الإضافية المسموحة (5 أدوار)، تُمدَّد مدة الاستثمار إلى 30 سنة، ليصبح إجمالي أدوار المبنى 22 دوراً بدلاً من 17.</p></div>
+<div class="acts"><a class="btn" href="https://docs.google.com/spreadsheets/d/1MHdv0xQ7fYHUT5BdTQm-V634T-8Yk-pu/edit?usp=sharing" target="_blank" rel="noopener"  data-ar="فتح الخطة الاستثمارية (Excel) ↗" data-en="Open investment plan (Excel) ↗">فتح الخطة الاستثمارية (Excel) ↗</a><a class="btn alt" href="#plan" data-ar="الخطة الاستثمارية التفصيلية (20 و30 سنة) ←" data-en="Detailed investment plan (20 & 30 years) →">الخطة الاستثمارية التفصيلية (20 و30 سنة) ←</a></div>
+<p class="note" style="margin-top:12px" data-ar="التكاليف تقديرية بدقة ±15% وتُؤكَّد بعروض أسعار؛ الحد الأدنى بأسعار الشراء المباشر بلا هامش مقاول، والحد الأعلى بأسعار مقاول رئيسي مع المصاريف والأرباح والطوارئ." data-en="Costs are estimates (±15%) to be confirmed by quotations; the low figure uses direct purchase prices without contractor margin, the high figure main-contractor rates with overheads, profit and contingency.">التكاليف تقديرية بدقة ±15% وتُؤكَّد بعروض أسعار؛ الحد الأدنى بأسعار الشراء المباشر بلا هامش مقاول، والحد الأعلى بأسعار مقاول رئيسي مع المصاريف والأرباح والطوارئ.</p>
+</div></section>
+
+<section id="gallery" class="band sand"><div class="wrap">
+<h2 data-ar="تصاميم تخيلية ثلاثية الأبعاد" data-en="Conceptual 3D views" style="font-size:clamp(30px,4vw,44px);margin-bottom:16px">تصاميم تخيلية ثلاثية الأبعاد</h2>
+<div class="gal">
+<figure><img src="img/render_front.jpg" alt=""><figcaption data-ar="الواجهة الرئيسية على شارع الحج" data-en="Main façade on Al-Hajj Street">الواجهة الرئيسية على شارع الحج</figcaption></figure>
+<figure><img src="img/render_dusk.jpg" alt=""><figcaption data-ar="منظور مسائي" data-en="Evening view">منظور مسائي</figcaption></figure>
+<figure><img src="img/render_street.jpg" alt=""><figcaption data-ar="من مستوى الشارع" data-en="Street level">من مستوى الشارع</figcaption></figure>
+<figure><img src="img/render_aerial.jpg" alt=""><figcaption data-ar="منظور جوي للموقع" data-en="Aerial context">منظور جوي للموقع</figcaption></figure>
+<figure><img src="img/render_day.jpg" alt=""><figcaption data-ar="منظور نهاري من الزاوية" data-en="Daytime corner view">منظور نهاري من الزاوية</figcaption></figure>
+</div>
+<p class="note" data-ar="الصور تصوّر تخيلي مبني على الواجهة المعتمدة ومخطط الدور المتكرر، وليست صوراً فوتوغرافية." data-en="Images are conceptual, based on the approved elevation and typical floor plan — not photographs.">الصور تصوّر تخيلي مبني على الواجهة المعتمدة ومخطط الدور المتكرر، وليست صوراً فوتوغرافية.</p>
+</div></section>
+
+<section id="contact" class="band contact"><div class="wrap cgrid">
+<div><h2 data-ar="للتواصل" data-en="Contact" style="font-size:36px;margin-bottom:12px">للتواصل</h2>
+<div style="font-size:24px;font-weight:700" data-ar="محمود نعيم عقيلي" data-en="Mahmoud Naeem Ageeli">محمود نعيم عقيلي</div>
+<p style="margin:8px 0 0"><span data-ar="جوال / واتساب:" data-en="Mobile / WhatsApp:">جوال / واتساب:</span> <a class="ltr" href="https://wa.me/966560978125">0560978125</a></p>
+<p style="margin:4px 0 0"><span data-ar="البريد:" data-en="Email:">البريد:</span> <a class="ltr" href="mailto:m.ageeli@peco-sa.com">m.ageeli@peco-sa.com</a></p>
+<p style="margin:14px 0 0"><a href="https://www.google.com/maps/search/?api=1&amp;query=21.456667,39.845500" data-ar="افتح الموقع في خرائط جوجل ↗" data-en="Open the location in Google Maps ↗">افتح الموقع في خرائط جوجل ↗</a></p></div>
+<a href="https://www.google.com/maps/search/?api=1&amp;query=21.456667,39.845500" aria-label="Open in Google Maps"><img class="qr" src="img/qr_location.svg" alt="QR code to the hotel location"></a>
+</div></section>
+
+</div>
+
+<div id="v-boq" class="view" hidden><section class="band"><div class="wrap">
+<div class="vhead"><h2 data-ar="جداول كميات الأعمال" data-en="Work quantity tables" style="font-size:clamp(26px,3.4vw,38px)">جداول كميات الأعمال</h2><a class="btn alt" href="#quantities" data-ar="→ العودة للموقع" data-en="← Back to site">→ العودة للموقع</a></div>
+<div class="tools" role="group" aria-label="Filter">
+<button type="button" class="flt" data-f="all" aria-pressed="true" data-ar="الكل" data-en="All">الكل</button>
+<button type="button" class="flt" data-f="done" aria-pressed="false" data-ar="المنجز" data-en="Completed">المنجز</button>
+<button type="button" class="flt" data-f="rem" aria-pressed="false" data-ar="المتبقي" data-en="Remaining">المتبقي</button>
+<label for="q" class="note" data-ar="بحث" data-en="Search">بحث</label><input id="q" type="search" autocomplete="off">
+<button type="button" id="openAll" data-ar="فتح كل الأقسام" data-en="Expand all">فتح كل الأقسام</button>
+</div>
+<div class="banner"><div><b data-ar="ملف حصر الكميات (POQ)" data-en="Bill of quantities file (POQ)">ملف حصر الكميات (POQ)</b><div style="font-size:14px;opacity:.85" data-ar="Excel بالمعادلات: الكميات الإجمالية والمنجزة والمتبقية مع الأسعار والملخص" data-en="Excel with formulas: gross, completed and remaining quantities with rates and summary">Excel بالمعادلات: الكميات الإجمالية والمنجزة والمتبقية مع الأسعار والملخص</div></div>
+<div class="acts" style="margin:0"><a class="btn" href="https://docs.google.com/spreadsheets/d/1lvyqVvFIsc1jlf_BusIe0OX6P_PmkvU0/edit?usp=sharing" target="_blank" rel="noopener"  data-ar="فتح POQ (عربي) ↗" data-en="Open POQ (Arabic) ↗">فتح POQ (عربي) ↗</a><a class="btn alt" href="https://docs.google.com/spreadsheets/d/1PL4jIzfOxlEeF1yar3-OEo_FRWP-gCK7/edit?usp=sharing" target="_blank" rel="noopener"  data-ar="فتح POQ (إنجليزي) ↗" data-en="Open POQ (English) ↗">فتح POQ (إنجليزي) ↗</a></div><span class="msg" id="dlmsg" role="status" style="color:#fff;width:100%"></span></div>
+<div id="boqbox"></div>
+<p class="note" data-ar="الكمية الإجمالية = حصر كامل البند؛ المنجز والمتبقي حسب نسب الإنجاز المقدّرة من زيارة الموقع. كميات الهيكل الخرساني تقديرية لعدم توفر المخططات الإنشائية." data-en="Gross quantity = full take-off of the item; completed and remaining follow the completion ratios estimated on site. Structural quantities are estimates as structural drawings were not available.">الكمية الإجمالية = حصر كامل البند؛ المنجز والمتبقي حسب نسب الإنجاز المقدّرة من زيارة الموقع. كميات الهيكل الخرساني تقديرية لعدم توفر المخططات الإنشائية.</p>
+</div></section></div>
+
+<div id="v-plans" class="view" hidden><section class="band"><div class="wrap">
+<div class="vhead"><h2 data-ar="المخططات المعمارية المعتمدة" data-en="Approved architectural drawings" style="font-size:clamp(26px,3.4vw,38px)">المخططات المعتمدة</h2><a class="btn alt" href="#project" data-ar="→ العودة للموقع" data-en="← Back to site">→ العودة للموقع</a></div>
+<p class="note" data-ar="16 لوحة معمارية من مكتب المهندس جميل الطلاقي للاستشارات الهندسية. اختر اللوحة من القائمة، واضغط على المخطط للتكبير." data-en="16 architectural sheets by Eng. Jameel Al-Talaqi Engineering Consultants. Pick a sheet from the list; click the drawing to zoom.">16 لوحة معمارية من مكتب المهندس جميل الطلاقي للاستشارات الهندسية. اختر اللوحة من القائمة، واضغط على المخطط للتكبير.</p>
+<div class="plans"><nav class="slist" id="slist" aria-label="Sheets"></nav>
+<div><div class="vbar"><h3 id="stitle"></h3><div class="tools" style="margin:0"><button type="button" id="sprev" aria-label="Previous sheet">‹</button><button type="button" id="snext" aria-label="Next sheet">›</button><button type="button" id="szoom" data-ar="تكبير" data-en="Zoom">تكبير</button><button type="button" class="btn" id="dlDWG" hidden data-ar="تنزيل كل المخططات PDF" data-en="Download all drawings (PDF)">تنزيل كل المخططات PDF</button></div></div>
+<div class="viewer" id="viewer"><img id="simg" alt="Architectural drawing sheet"></div><span class="msg" id="dlmsg3" role="status"></span></div></div>
+</div></section></div>
+
+<div id="v-plan" class="view" hidden><section class="band"><div class="wrap">
+<div class="vhead"><h2 data-ar="الخطة الاستثمارية — حالتا 20 و30 سنة" data-en="Investment plan — 20 and 30-year cases" style="font-size:clamp(26px,3.4vw,38px)">الخطة الاستثمارية — حالتا 20 و30 سنة</h2><a class="btn alt" href="#invest" data-ar="→ العودة للموقع" data-en="← Back to site">→ العودة للموقع</a></div>
+<p class="note" data-ar="خطة من منظور المستثمر: يموّل الاستكمال ويشغّل الفندق ويدفع الإيجار للمالك، ويعود المبنى للمالك بنهاية العقد. شروط العقد من البروشور الاستثماري للمالك، وأداء السوق من تقارير منشورة (المصادر أسفل الصفحة)." data-en="Investor view: funds completion, operates the hotel and pays rent to the owner; the building returns to the owner at term end. Contract terms from the owner's investment brochure; market performance from published reports (sources below).">خطة من منظور المستثمر: يموّل الاستكمال ويشغّل الفندق ويدفع الإيجار للمالك، ويعود المبنى للمالك بنهاية العقد. شروط العقد من البروشور الاستثماري للمالك، وأداء السوق من تقارير منشورة (المصادر أسفل الصفحة).</p>
+<div class="banner"><div><b data-ar="ملف الخطة الاستثمارية (Excel)" data-en="Investment plan workbook (Excel)">ملف الخطة الاستثمارية (Excel)</b><div style="font-size:14px;opacity:.85" data-ar="نموذج مالي بالمعادلات: الافتراضات، التدفقات النقدية لـ20 و30 سنة، الملخص، ومؤشرات السوق" data-en="Live-formula model: assumptions, 20 and 30-year cash flows, summary and market benchmarks">نموذج مالي بالمعادلات: الافتراضات، التدفقات النقدية لـ20 و30 سنة، الملخص، ومؤشرات السوق</div></div><div class="acts" style="margin:0"><a class="btn" href="https://docs.google.com/spreadsheets/d/1MHdv0xQ7fYHUT5BdTQm-V634T-8Yk-pu/edit?usp=sharing" target="_blank" rel="noopener"  data-ar="فتح الخطة الاستثمارية ↗" data-en="Open investment plan ↗">فتح الخطة الاستثمارية ↗</a></div><span class="msg" id="dlmsg5" role="status" style="color:#fff;width:100%"></span></div>
+<div class="plan-terms">
+<div><b data-ar="20 سنة ← 30 سنة" data-en="20 → 30 years">20 سنة ← 30 سنة</b><span data-ar="تمديد إلى 30 سنة عند بناء 5 أدوار إضافية (17 ← 22 دوراً)" data-en="Extended to 30 years if 5 extra floors are built (17 → 22 floors)">تمديد إلى 30 سنة عند بناء 5 أدوار إضافية (17 ← 22 دوراً)</span></div>
+<div><b data-ar="سنتان بدون إيجار" data-en="2 rent-free years">سنتان بدون إيجار</b><span data-ar="فترة التشطيب والتجهيز" data-en="Fit-out period">فترة التشطيب والتجهيز</span></div>
+<div><b data-ar="2 – 2.5 مليون ر.س" data-en="SAR 2–2.5 m">2 – 2.5 مليون ر.س</b><span data-ar="إيجار سنوي للمالك من السنة الثالثة" data-en="Annual rent to owner from year 3">إيجار سنوي للمالك من السنة الثالثة</span></div>
+<div><b data-ar="1,600 ← 2,400 حاج" data-en="1,600 → 2,400 pilgrims">1,600 ← 2,400 حاج</b><span data-ar="297 ← 457 غرفة" data-en="297 → 457 rooms">297 ← 457 غرفة</span></div>
+</div>
+<h3 data-ar="عدّل الافتراضات وشاهد النتائج مباشرة" data-en="Adjust assumptions and see results live" style="font-size:20px;margin-bottom:10px">عدّل الافتراضات وشاهد النتائج مباشرة</h3>
+<div class="ctrls">
+<label><span data-ar="الإيجار السنوي للمالك" data-en="Annual rent to owner">الإيجار السنوي للمالك</span><select id="c-rent" dir="ltr"><option value="2000000">2.0 M</option><option value="2250000" selected>2.25 M</option><option value="2500000">2.5 M</option></select></label>
+<label><span data-ar="تكلفة استكمال المبنى الحالي" data-en="Completion cost (existing building)">تكلفة استكمال المبنى الحالي</span><select id="c-capex" dir="ltr"><option value="30000000">30.0 M — Brochure</option><option value="35100000" selected>35.1 M — POQ</option><option value="61300000">61.3 M — Contractor</option></select></label>
+<label><span data-ar="سعر سكن الحاج للموسم" data-en="Hajj rate per pilgrim (season)">سعر سكن الحاج للموسم</span><input type="range" id="c-hajj" min="1500" max="4000" step="100" value="2500"><output id="o-hajj"></output></label>
+<label><span data-ar="إشغال بقية السنة" data-en="Occupancy rest of year">إشغال بقية السنة</span><input type="range" id="c-occ" min="35" max="75" step="1" value="55"><output id="o-occ"></output></label>
+<label><span data-ar="متوسط سعر الغرفة بقية السنة" data-en="Average room rate rest of year">متوسط سعر الغرفة بقية السنة</span><input type="range" id="c-adr" min="120" max="350" step="10" value="200"><output id="o-adr"></output></label>
+<label><span data-ar="متوسط سعر الغرفة في رمضان" data-en="Average room rate in Ramadan">متوسط سعر الغرفة في رمضان</span><input type="range" id="c-ram" min="250" max="900" step="25" value="500"><output id="o-ram"></output></label>
+</div>
+<div class="split">
+<div><h3 data-ar="مقارنة الحالتين" data-en="Case comparison" style="font-size:20px">مقارنة الحالتين</h3><div class="scroll"><table class="cmp" id="cmp"></table></div></div>
+<div><h3 data-ar="التدفق النقدي التراكمي للمستثمر" data-en="Investor cumulative cash flow" style="font-size:20px">التدفق النقدي التراكمي للمستثمر</h3>
+<div class="chartbox"><svg id="cfchart" role="img" aria-label="Cumulative cash flow chart"></svg></div>
+<div class="leg"><span><i style="background:#12284a"></i><span data-ar="حالة 20 سنة" data-en="20-year case">حالة 20 سنة</span></span><span><i style="background:#c9a227"></i><span data-ar="حالة 30 سنة" data-en="30-year case">حالة 30 سنة</span></span></div>
+<h3 data-ar="إيرادات ومصروفات السنة الخامسة (تشغيل مستقر)" data-en="Year-5 revenue and costs (stabilised)" style="font-size:20px;margin-top:20px">إيرادات ومصروفات السنة الخامسة (تشغيل مستقر)</h3><div id="y5bars"></div></div>
+</div>
+<div class="vbar" style="margin-top:26px"><h3 data-ar="الجدول السنوي" data-en="Annual schedule" style="font-size:20px">الجدول السنوي</h3>
+<div class="tools" style="margin:0" role="group" aria-label="Scenario"><button type="button" class="sc" data-s="20" aria-pressed="true" data-ar="20 سنة" data-en="20 years">20 سنة</button><button type="button" class="sc" data-s="30" aria-pressed="false" data-ar="30 سنة" data-en="30 years">30 سنة</button></div></div>
+<div class="scroll"><table class="yr" id="yrtbl"></table></div>
+<div class="banner" style="margin-top:22px"><div><b data-ar="النموذج المالي الكامل (Excel)" data-en="Full financial model (Excel)">النموذج المالي الكامل (Excel)</b><div style="font-size:14px;opacity:.85" data-ar="الافتراضات، التدفقات النقدية لـ20 و30 سنة، مؤشرات السوق والمصادر" data-en="Assumptions, 20 and 30-year cash flows, market benchmarks and sources">الافتراضات، التدفقات النقدية لـ20 و30 سنة، مؤشرات السوق والمصادر</div></div><div class="acts" style="margin:0"><a class="btn" href="https://docs.google.com/spreadsheets/d/1MHdv0xQ7fYHUT5BdTQm-V634T-8Yk-pu/edit?usp=sharing" target="_blank" rel="noopener"  data-ar="فتح الخطة الاستثمارية ↗" data-en="Open investment plan ↗">فتح الخطة الاستثمارية ↗</a><a class="btn alt" href="https://docs.google.com/spreadsheets/d/1lvyqVvFIsc1jlf_BusIe0OX6P_PmkvU0/edit?usp=sharing" target="_blank" rel="noopener"  data-ar="فتح ملف POQ ↗" data-en="Open POQ ↗">فتح ملف POQ ↗</a></div><span class="msg" id="dlmsg4" role="status" style="color:#fff;width:100%"></span></div>
+<div class="split" style="margin-top:24px">
+<div><h3 data-ar="أداء الفنادق في مكة" data-en="Makkah hotel performance" style="font-size:20px">أداء الفنادق في مكة</h3>
+<table class="cmp"><tbody>
+<tr><td data-ar="إشغال فنادق مكة — الربع الأول 2026" data-en="Makkah hotel occupancy — Q1 2026">إشغال فنادق مكة — الربع الأول 2026</td><td class="v">59.5%</td></tr>
+<tr><td data-ar="إشغال مكة — الربع الثاني 2026 (JLL)" data-en="Makkah occupancy — Q2 2026 (JLL)">إشغال مكة — الربع الثاني 2026 (JLL)</td><td class="v">68.2%</td></tr>
+<tr><td data-ar="إشغال ومتوسط سعر — يناير–مايو 2026 (STR)" data-en="Occupancy & ADR — Jan–May 2026 (STR)">إشغال ومتوسط سعر — يناير–مايو 2026 (STR)</td><td class="v">73% · 918</td></tr>
+<tr><td data-ar="متوسط سعر الغرفة — أول 4 أشهر 2026 (Knight Frank)" data-en="ADR — first 4 months 2026 (Knight Frank)">متوسط سعر الغرفة — أول 4 أشهر 2026 (Knight Frank)</td><td class="v">775</td></tr>
+<tr><td data-ar="فنادق 3 نجوم — مواسم عادية" data-en="3-star hotels — normal seasons">فنادق 3 نجوم — مواسم عادية</td><td class="v">250–750</td></tr>
+<tr><td data-ar="سكن الحاج للموسم حسب القرب من الحرم" data-en="Hajj housing per pilgrim by distance">سكن الحاج للموسم حسب القرب من الحرم</td><td class="v">2,000–7,500</td></tr>
+<tr><td data-ar="متوسط الإقامة في فنادق مكة" data-en="Average stay, Makkah hotels">متوسط الإقامة في فنادق مكة</td><td class="v">5.2</td></tr>
+</tbody></table>
+<p class="note" data-ar="الأسعار بالريال. متوسطات مكة الكلية مرتفعة بسبب فنادق المنطقة المركزية الفاخرة؛ الخطة تستخدم أسعاراً أقل تناسب موقع الفندق على شارع الحج." data-en="Rates in SAR. City-wide Makkah averages are lifted by luxury central-area hotels; the plan uses lower rates suited to the Al-Hajj Street location.">الأسعار بالريال. متوسطات مكة الكلية مرتفعة بسبب فنادق المنطقة المركزية الفاخرة؛ الخطة تستخدم أسعاراً أقل تناسب موقع الفندق على شارع الحج.</p></div>
+<div><h3 data-ar="الخدمات والمعالم حول الفندق" data-en="Services and landmarks around the hotel" style="font-size:20px">الخدمات والمعالم حول الفندق</h3>
+<table class="cmp"><tbody id="svc"></tbody></table></div>
+</div>
+<h3 data-ar="جدول افتراضات النموذج (من ملف Excel)" data-en="Model assumptions (from the Excel workbook)" style="font-size:20px;margin-top:26px">جدول افتراضات النموذج (من ملف Excel)</h3>
+<div class="scroll"><table class="cmp stack" id="assump"></table></div>
+<h3 data-ar="المصادر" data-en="Sources" style="font-size:18px;margin-top:22px">المصادر</h3>
+<ul class="src">
+<li><a href="https://www.argaam.com/en/article/articledetail/id/1925881">GASTAT via Argaam — Saudi hotel occupancy Q1 2026</a></li>
+<li><a href="https://www.argaam.com/en/article/articledetail/id/1895796">GASTAT via Argaam — Q4 2025</a></li>
+<li><a href="https://www.zawya.com/en/business/saudi-hotel-sector-defies-travel-disruptions-as-makkah-revpar-rises-8.7-jll-468032">JLL KSA Hotels Market Dynamics Q2 2026 (Zawya)</a></li>
+<li><a href="https://cavendishmaxwell.com/resources/uploads/2026/06/Saudi-Arabia-Hospitality-and-Tourism-Snapshot.pdf">Cavendish Maxwell / STR — Saudi Hospitality Snapshot 2026</a></li>
+<li><a href="https://www.arabnews.pk/node/2648123/business-economy">Knight Frank — Saudi Hospitality & Religious Tourism (Arab News)</a></li>
+<li><a href="https://www.bedinroom.com/blog/%D9%81%D9%86%D8%A7%D8%AF%D9%82-%D9%85%D9%83%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%A8%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D8%B1%D9%85-3-%D9%86%D8%AC%D9%88%D9%85">3-star Makkah hotel rates 2026</a></li>
+<li><a href="https://www.alwatan.com.sa/article/108438">جريدة الوطن — إيجارات إسكان الحجاج</a></li>
+<li><a href="https://hotelsmag.com/news/dubai-to-riyadh-how-the-middle-east-became-the-worlds-leading-hospitality-region/">HotStats — Saudi labour cost ratio 2025</a></li>
+</ul>
+<p class="note" data-ar="تقديرات أولية قبل الزكاة والضريبة والتمويل البنكي، وتُستكمل بدراسة جدوى معتمدة. بناء الأدوار الإضافية مشروط بالتحقق الإنشائي من قدرة الأساسات والأعمدة وبموافقة الأمانة." data-en="Preliminary estimates before zakat, tax and bank financing; to be completed by an accredited feasibility study. Building the extra floors depends on structural verification of foundations and columns and municipal approval.">تقديرات أولية قبل الزكاة والضريبة والتمويل البنكي، وتُستكمل بدراسة جدوى معتمدة. بناء الأدوار الإضافية مشروط بالتحقق الإنشائي من قدرة الأساسات والأعمدة وبموافقة الأمانة.</p>
+</div></section></div>
+
+<div id="v-license" class="view" hidden><section class="band"><div class="wrap lic">
+<div class="vhead"><h2 data-ar="رخصة البناء" data-en="Building permit" style="font-size:clamp(26px,3.4vw,38px)">رخصة البناء</h2><a class="btn alt" href="#project" data-ar="→ العودة للموقع" data-en="← Back to site">→ العودة للموقع</a></div>
+<div class="lfacts">
+<div><span data-ar="الجهة" data-en="Issuer">الجهة</span><b data-ar="أمانة العاصمة المقدسة" data-en="Makkah Municipality">أمانة العاصمة المقدسة</b></div>
+<div><span data-ar="نوع الرخصة" data-en="Type">نوع الرخصة</span><b data-ar="إصدار جديد — سكني تجاري" data-en="New issue — residential/commercial">إصدار جديد — سكني تجاري</b></div>
+<div><span data-ar="تاريخ الإصدار" data-en="Issue date">تاريخ الإصدار</span><b>1433/09/25</b></div>
+<div><span data-ar="الموقع" data-en="Location">الموقع</span><b data-ar="شارع الحج — مكة المكرمة" data-en="Al-Hajj Street — Makkah">شارع الحج — مكة المكرمة</b></div>
+<div><span data-ar="الإحداثيات" data-en="Coordinates">الإحداثيات</span><a class="ltr" href="https://www.google.com/maps/search/?api=1&amp;query=21.456667,39.845500" style="font-weight:700;color:var(--navy)">21.456667, 39.845500 ↗</a></div>
+<div><span data-ar="مساحة الأرض" data-en="Plot area">مساحة الأرض</span><b>2,400 m²</b></div>
+<div><span data-ar="إجمالي المسطحات" data-en="Total built-up area">إجمالي المسطحات</span><b>29,755 m²</b></div>
+</div>
+<img src="img/license-1.jpg" alt="Building permit document">
+<div class="tools" id="dlrow2" hidden style="margin-top:16px"><button type="button" class="btn" id="dlLIC" data-ar="تنزيل رخصة البناء PDF" data-en="Download permit (PDF)">تنزيل رخصة البناء PDF</button><span class="msg" id="dlmsg2" role="status"></span></div>
+</div></section></div>
+
+<nav class="mnav" aria-label="Mobile">
+<a href="#top" data-v="main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a>
+<a href="#location" data-v="main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-ar="الموقع" data-en="Location">الموقع</span></a>
+<a href="#boq" data-v="boq"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span data-ar="الكميات" data-en="Quantities">الكميات</span></a>
+<a href="#plans" data-v="plans"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg><span data-ar="المخططات" data-en="Drawings">المخططات</span></a>
+<a href="#plan" data-v="plan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span data-ar="الاستثمار" data-en="Invest">الاستثمار</span></a>
+</nav>
+<a class="fab" href="https://wa.me/966560978125" aria-label="WhatsApp 0560978125"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/><path d="M9 9.5c.3 2.2 2.3 4.2 4.5 4.5l1.2-1.2 1.8.9c-.3 1.2-1.3 1.8-2.5 1.6A6.5 6.5 0 0 1 8.4 10c-.2-1.2.4-2.2 1.6-2.5l.9 1.8z"/></svg></a>
+
+<script>
+{
+const R=[{"key": "haram", "ar": "المسجد الحرام (الكعبة المشرفة)", "en": "Masjid Al-Haram (Holy Kaaba)", "air": 4.29, "road": 8.9, "min": 11, "via_ar": "شارع الحج ← شارع الخنساء ← طريق الملك فيصل ← طريق المسجد الحرام", "via_en": "Al-Hajj St → Al-Khansa St → King Faisal Rd → Al-Masjid Al-Haram Rd"}, {"key": "clock", "ar": "أبراج البيت (ساعة مكة)", "en": "Abraj Al-Bait (Makkah Clock Tower)", "air": 4.68, "road": 8.5, "min": 10, "via_ar": "شارع الحج ← شارع ريع ذاخر ← طريق المسجد الحرام ← الدائري الثاني ← شارع أجياد", "via_en": "Al-Hajj St → Ray Zakhir St → Al-Masjid Al-Haram Rd → 2nd Ring Rd → Ajyad St"}, {"key": "hira", "ar": "جبل النور (غار حراء)", "en": "Jabal Al-Nour (Cave of Hira)", "air": 1.47, "road": 6.1, "min": 8, "via_ar": "شارع الحج ← طريق الملك فيصل ← شارع النور", "via_en": "Al-Hajj St → King Faisal Rd → Al-Nour St"}, {"key": "taneem", "ar": "مسجد التنعيم (مسجد عائشة) – الميقات", "en": "Al-Taneem (Aisha) Mosque – Miqat", "air": 4.74, "road": 6.2, "min": 6, "via_ar": "شارع الحج ← الدائري الثالث", "via_en": "Al-Hajj St → 3rd Ring Rd"}, {"key": "jamarat", "ar": "منشأة الجمرات – منى", "en": "Jamarat Complex – Mina", "air": 4.71, "road": 10.2, "min": 13, "via_ar": "شارع الحج ← طريق الملك فيصل ← طريق المسجد الحرام ← طريق الملك فهد (النفق) ← جسر الملك خالد", "via_en": "Al-Hajj St → King Faisal Rd → Al-Masjid Al-Haram Rd → King Fahd Rd (tunnel) → King Khalid Bridge"}, {"key": "hhr", "ar": "محطة قطار الحرمين – الرصيفة", "en": "Haramain HSR Station – Al-Rusaifah", "air": 7.31, "road": 13.1, "min": 15, "via_ar": "شارع الحج ← الدائري الثالث ← طريق المدينة ← شارع الحجون ← قصر الضيافة ← شارع عبدالله عريف", "via_en": "Al-Hajj St → 3rd Ring Rd → Madinah Rd → Al-Hajun St → Qasr Al-Diyafa → Abdullah Arif St"}, {"key": "muzdalifah", "ar": "مشعر مزدلفة (المشعر الحرام)", "en": "Muzdalifah (Al-Mash'ar Al-Haram)", "air": 10.46, "road": 15.1, "min": 16, "via_ar": "شارع الحج ← طريق الملك فيصل ← طريق المسجد الحرام ← طريق الملك عبدالعزيز (طريق 38)", "via_en": "Al-Hajj St → King Faisal Rd → Al-Masjid Al-Haram Rd → King Abdulaziz Rd (Rd 38)"}, {"key": "thawr", "ar": "جبل ثور", "en": "Jabal Thawr", "air": 8.87, "road": 15.7, "min": 26, "via_ar": "شارع الحج ← طريق المسجد الحرام ← الدائري الثاني ← شارع أجياد ← حي العزيزية", "via_en": "Al-Hajj St → Al-Masjid Al-Haram Rd → 2nd Ring Rd → Ajyad St → Al-Aziziyah"}, {"key": "rahmah", "ar": "مشعر عرفات (جبل الرحمة)", "en": "Arafat (Jabal Al-Rahmah)", "air": 18.28, "road": 26.7, "min": 31, "via_ar": "شارع الحج ← طريق الملك فيصل ← طريق الملك فهد ← طرق المشاعر (78 و72)", "via_en": "Al-Hajj St → King Faisal Rd → King Fahd Rd → Mashaer roads (78 & 72)"}, {"key": "jed", "ar": "مطار الملك عبدالعزيز الدولي – جدة", "en": "King Abdulaziz Int'l Airport – Jeddah", "air": 72.92, "road": 100.0, "min": 71, "via_ar": "شارع الحج ← الدائري الثالث ← طريق مكة–جدة السريع ← طريق الحرمين", "via_en": "Al-Hajj St → 3rd Ring Rd → Makkah–Jeddah Expressway → Haramain Rd"}];
+const COL={haram:'#c9a227',clock:'#c9a227',hira:'#2f855a',taneem:'#6b46c1',jamarat:'#d9480f',hhr:'#1971c2',muzdalifah:'#d9480f',thawr:'#2f855a',rahmah:'#d9480f',jed:'#12284a'};
+const PROG={ar:[['البدروم','خدمات — 1,749 م²'],['الأرضي','بهو استقبال + محلات — 1,542 م²'],['الميزانين','خدمات وتجاري — 1,154 م²'],['3 أدوار مواقف','77 موقف — 5,322 م²'],['دور المطعم','مطعم ومطبخ مركزي — 1,628 م²'],['دور المصلى','مصلى ومواضئ — 1,628 م²'],['دور الخدمات','خدمات فندقية — 1,628 م²'],['9 أدوار متكررة','32 غرفة/دور حول فناء — 12,695 م²'],['الدور الأخير','9 غرف — 488 م²']],
+ en:[['Basement','Services — 1,749 m²'],['Ground','Lobby + shops — 1,542 m²'],['Mezzanine','Services & retail — 1,154 m²'],['3 parking floors','77 bays — 5,322 m²'],['Restaurant floor','Restaurant & kitchen — 1,628 m²'],['Prayer floor','Prayer hall & ablution — 1,628 m²'],['Services floor','Back-of-house — 1,628 m²'],['9 typical floors','32 rooms/floor around an atrium — 12,695 m²'],['Top floor','9 rooms — 488 m²']]};
+const DONE={ar:['الهيكل الخرساني لجميع الأدوار','معظم أعمال البلوك','لياسة المواقف والبدروم وأجزاء من الأدوار','لياسة الجدران الجانبية الخارجية'],en:['Concrete frame, all floors','Most blockwork','Plaster in parking, basement & parts of floors','External plaster on side walls']};
+const REM={ar:['تشطيبات كاملة: أرضيات، جبس، دهانات، أبواب','واجهات زجاجية وحجرية','تكييف دكت سبليت ≈ 1,060 طن تبريد (343 وحدة)','مكافحة حريق ≈ 2,500 رشاش + مضخات معتمدة','كهرباء وتيار خفيف وأقفال ذكية','8 مصاعد + ديكورات وأثاث 297 غرفة'],en:['Full finishes: floors, gypsum, paint, doors','Curtain-wall glazing & stone façades','Ducted-split A/C ≈ 1,060 TR (343 units)','Fire fighting ≈ 2,500 sprinklers + listed pumps','Electrical, ELV & smart locks','8 lifts + interiors & FF&E for 297 rooms']};
+let L='ar', M='road';
+const $=s=>document.querySelector(s);
+const SH={haram:['المسجد الحرام','Masjid Al-Haram'],clock:['أبراج البيت','Abraj Al-Bait'],hira:['جبل النور (غار حراء)','Jabal Al-Nour'],taneem:['ميقات التنعيم','Al-Taneem Miqat'],jamarat:['الجمرات — منى','Jamarat — Mina'],hhr:['قطار الحرمين','Haramain Train'],muzdalifah:['مزدلفة','Muzdalifah'],thawr:['جبل ثور','Jabal Thawr'],rahmah:['عرفات','Arafat'],jed:['مطار جدة','Jeddah Airport']};
+const sn=r=>SH[r.key][L==='ar'?0:1];
+const nm=r=>L==='ar'?r.ar:r.en, vi=r=>L==='ar'?r.via_ar:r.via_en;
+const U=()=>L==='ar'?{km:'كم',mn:'د'}:{km:'km',mn:'min'};
+function draw(){
+ const u=U(); const local=R.filter(r=>r.key!=='jed');
+ const val=r=>M==='road'?r.road:M==='air'?r.air:r.min; const mx=Math.max(...local.map(val));
+ $('#bars').innerHTML=local.slice().sort((a,b)=>val(a)-val(b)).map(r=>`<div class="bar"><div class="n">${sn(r)}</div><div class="t"><i style="width:${(val(r)/mx*100).toFixed(0)}%"></i></div><div class="v">${M==='min'?r.min+' '+u.mn:val(r).toFixed(1)+' '+u.km}</div></div>`).join('');
+ $('#tbl tbody').innerHTML=R.map((r,i)=>`<tr><td class="num">${r.key==='jed'?'✈':i+1}</td><td><b>${nm(r)}</b></td><td class="num">${r.air.toFixed(1)}</td><td class="num"><b>${r.road.toFixed(1)}</b></td><td class="num">${r.min}</td><td class="via">${vi(r)}</td></tr>`).join('');
+ $('#legend').innerHTML=local.map((r,i)=>`<div><i style="background:${COL[r.key]}">${i+1}</i><span>${sn(r)}</span></div>`).join('');
+ $('#prog').innerHTML=PROG[L].map(p=>`<div><b>${p[0]}</b><span>${p[1]}</span></div>`).join('');
+ $('#done').innerHTML=DONE[L].map(x=>`<li>${x}</li>`).join(''); $('#rem').innerHTML=REM[L].map(x=>`<li>${x}</li>`).join('');
+ for(const c of document.querySelectorAll('.stack td'))c.removeAttribute('data-l');
+}
+function setLang(l){L=l;const h=document.documentElement;h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
+ for(const e of document.querySelectorAll('[data-ar]'))e.textContent=e.dataset[l];
+ $('#lang').textContent=l==='ar'?'English':'العربية';document.title=l==='ar'?'فندق شارع الحج — مكة':'Al-Hajj Street Hotel — Makkah';
+ try{localStorage.setItem('hotel-lang',l)}catch(e){} draw(); drawQ(); drawBoq(); drawPlans(); drawPlan(); drawAsm();}
+function setM(m){M=m;for(const [id,k] of [['mRoad','road'],['mAir','air'],['mTime','min']])$('#'+id).setAttribute('aria-pressed',String(k===m));draw();}
+
+const BOQ=[{"ar": "الهيكل الخرساني (منفّذ — تقدير)", "en": "Reinforced-concrete structure (completed — estimate)", "items": [{"code": "0.01", "ar": "خرسانة مسلحة للأساسات والأعمدة والجسور والبلاطات (تقدير 0.45 م³/م²)", "en": "Reinforced concrete — foundations, columns, beams, slabs (est. 0.45 m³/m²)", "u_ar": "م³", "u_en": "m³", "g": 13390, "dp": 1.0, "done": 13390, "rem": 0}, {"code": "0.02", "ar": "حديد تسليح (تقدير 110 كجم/م³)", "en": "Reinforcement steel (est. 110 kg/m³)", "u_ar": "طن", "u_en": "t", "g": 1473, "dp": 1.0, "done": 1473, "rem": 0}, {"code": "0.03", "ar": "مسطحات الهيكل المنفّذة حسب الرخصة", "en": "Structural floor area built (per permit)", "u_ar": "م²", "u_en": "m²", "g": 29755, "dp": 1.0, "done": 29755, "rem": 0}]}, {"en": "Remaining civil works", "items": [{"code": "1.01", "en": "Hollow concrete block 200 mm to remaining partitions and parapets, incl. mortar and joint reinforcement", "ar": "بلوك أسمنتي مفرغ 20 سم للقواطع والدراوي المتبقية — شامل المونة والتسليح الأفقي", "u_en": "m²", "u_ar": "م²", "g": 22921.9, "rem": 2292.2, "dp": 0.9, "done": 20629.7}, {"code": "1.02", "en": "Cement plaster internal, two coats, with mesh at block/concrete junctions", "ar": "لياسة أسمنتية داخلية طبقتان مع زوايا وشبك عند التقاء الخرسانة بالبلوك", "u_en": "m²", "u_ar": "م²", "g": 45843.8, "rem": 18337.5, "dp": 0.6, "done": 27506.3}, {"code": "1.03", "en": "Sand-cement floor screed 50–70 mm", "ar": "صبة تسوية (سكريد) رملية أسمنتية سمك 5–7 سم للأرضيات", "u_en": "m²", "u_ar": "م²", "g": 18066.6, "rem": 17163.3, "dp": 0.05, "done": 903.3}, {"code": "1.04", "en": "Roof: 2 × 4 mm bituminous membrane + 50 mm XPS + protection screed & cement tiles", "ar": "عزل مائي بالأغشية البيتومينية مع عزل حراري بوليسترين 5 سم وبلاط سطح للأسطح المكشوفة", "u_en": "m²", "u_ar": "م²", "g": 1845.1, "rem": 1845.1, "dp": 0, "done": 0.0}, {"code": "1.05", "en": "Cementitious flexible waterproofing (2 coats) to bathrooms, kitchen, ablution", "ar": "عزل مائي أسمنتي مرن (طبقتان) لأرضيات الحمامات والمطابخ ومناطق الوضوء", "u_en": "m²", "u_ar": "م²", "g": 2657.0, "rem": 2657.0, "dp": 0, "done": 0.0}, {"code": "1.06", "en": "Potable-water approved epoxy lining to water tanks", "ar": "تبطين داخلي للخزانات بإيبوكسي معتمد لمياه الشرب", "u_en": "m²", "u_ar": "م²", "g": 3070.5, "rem": 3070.5, "dp": 0, "done": 0.0}], "ar": "الأعمال المدنية المتبقية"}, {"en": "Finishes — floors & tiling", "items": [{"code": "2.01", "en": "Local porcelain 60×60 grade A to rooms, incl. adhesive & grout", "ar": "بورسلين 60×120 سم درجة أولى لأرضيات الغرف شامل اللاصق والترويب", "u_en": "m²", "u_ar": "م²", "g": 6534, "rem": 6534, "dp": 0, "done": 0}, {"code": "2.02", "en": "Local anti-slip ceramic 30×30 to bathroom floors", "ar": "سيراميك 30×60 مانع للانزلاق لأرضيات الحمامات", "u_en": "m²", "u_ar": "م²", "g": 1247.4, "rem": 1247.4, "dp": 0, "done": 0.0}, {"code": "2.03", "en": "Local ceramic 30×60 to bathroom walls up to ceiling", "ar": "سيراميك/بورسلين 30×60 لجدران الحمامات حتى السقف", "u_en": "m²", "u_ar": "م²", "g": 5837.8, "rem": 5837.8, "dp": 0, "done": 0.0}, {"code": "2.04", "en": "Large-format marble-look porcelain 60×120 to lobby and part mezzanine (in lieu of natural marble)", "ar": "بورسلين 60×120 بشكل رخام لأرضيات البهو وجزء من الميزانين", "u_en": "m²", "u_ar": "م²", "g": 1699.9, "rem": 1699.9, "dp": 0, "done": 0.0}, {"code": "2.05", "en": "Local porcelain 60×60 to corridors, restaurant, mezzanine", "ar": "بورسلين 60×120 لأرضيات الممرات والمطعم والميزانين", "u_en": "m²", "u_ar": "م²", "g": 4049.3, "rem": 4049.3, "dp": 0, "done": 0.0}, {"code": "2.06", "en": "Anti-slip quarry/ceramic tiles to kitchen floor", "ar": "بلاط مطابخ مانع انزلاق للأرضيات", "u_en": "m²", "u_ar": "م²", "g": 462.8, "rem": 462.8, "dp": 0, "done": 0.0}, {"code": "2.07", "en": "Ceramic wall tiles to kitchen up to 2.4 m", "ar": "بلاط جدران المطبخ حتى ارتفاع 2.4 م", "u_en": "m²", "u_ar": "م²", "g": 555.3, "rem": 555.3, "dp": 0, "done": 0.0}, {"code": "2.08", "en": "Local ceramic 60×60 to services floor", "ar": "سيراميك أرضيات دور الخدمات", "u_en": "m²", "u_ar": "م²", "g": 1322.2, "rem": 1322.2, "dp": 0, "done": 0.0}, {"code": "2.09", "en": "Tiling to ablution areas and prayer-floor toilets", "ar": "بلاط وتكسيات مناطق الوضوء ودورات المصلى", "u_en": "m²", "u_ar": "م²", "g": 595.0, "rem": 595.0, "dp": 0, "done": 0.0}, {"code": "2.10", "en": "Prayer-hall carpet (local tufted, mosque pattern)", "ar": "موكيت المصلى", "u_en": "m²", "u_ar": "م²", "g": 1123.9, "rem": 1123.9, "dp": 0, "done": 0.0}, {"code": "2.11", "en": "Floor hardener + 2-coat epoxy paint (in lieu of self-levelling) to parking & basement, incl. bay markings", "ar": "مقوّي أرضيات + دهان إيبوكسي للمواقف والبدروم مع تخطيط المواقف", "u_en": "m²", "u_ar": "م²", "g": 6324.6, "rem": 6324.6, "dp": 0, "done": 0.0}, {"code": "2.12", "en": "Local granite/marble stair treads & risers", "ar": "درجات وقوائم رخام للسلالم", "u_en": "lm", "u_ar": "م.ط", "g": 2173.6, "rem": 2173.6, "dp": 0, "done": 0.0}, {"code": "2.13", "en": "Local granite stair landings", "ar": "بسطات سلالم رخام", "u_en": "m²", "u_ar": "م²", "g": 608, "rem": 608, "dp": 0, "done": 0}, {"code": "2.14", "en": "Porcelain skirting 100 mm (cut from floor tile)", "ar": "وزرات (نعلات) بورسلين/رخام ارتفاع 10 سم", "u_en": "lm", "u_ar": "م.ط", "g": 10978.6, "rem": 10978.6, "dp": 0, "done": 0.0}], "ar": "الأرضيات والتكسيات"}, {"en": "Finishes — paint & ceilings", "items": [{"code": "3.01", "en": "Emulsion paint (local brand): primer + putty + 2 coats to room walls", "ar": "دهان بلاستيك جوتن/الجزيرة طبقة أساس + معجون + طبقتان لجدران الغرف", "u_en": "m²", "u_ar": "م²", "g": 14760.9, "rem": 14760.9, "dp": 0, "done": 0.0}, {"code": "3.02", "en": "Washable emulsion paint to residential corridors (in lieu of vinyl wallcovering)", "ar": "دهان قابل للغسيل لجدران الممرات السكنية", "u_en": "m²", "u_ar": "م²", "g": 8972.3, "rem": 8972.3, "dp": 0, "done": 0.0}, {"code": "3.03", "en": "Emulsion paint to public-floor walls", "ar": "دهان جدران الأدوار العامة", "u_en": "m²", "u_ar": "م²", "g": 9812.6, "rem": 9812.6, "dp": 0, "done": 0.0}, {"code": "3.04", "en": "Emulsion paint to parking & basement walls, columns, soffits (no putty)", "ar": "دهان جدران وأعمدة وأسقف المواقف والبدروم", "u_en": "m²", "u_ar": "م²", "g": 12825.6, "rem": 12825.6, "dp": 0, "done": 0.0}, {"code": "3.05", "en": "Paint to atrium walls & parapets", "ar": "دهان جدران الفناء الداخلي والدراوي", "u_en": "m²", "u_ar": "م²", "g": 3718, "rem": 3718, "dp": 0, "done": 0}, {"code": "3.06", "en": "Textured exterior paint to side elevations", "ar": "دهان خارجي تكستشر للواجهات الجانبية", "u_en": "m²", "u_ar": "م²", "g": 6336, "rem": 1267.2, "dp": 0.8, "done": 5068.8}, {"code": "3.07", "en": "Gypsum-board suspended ceilings to rooms with simple cornice", "ar": "أسقف جبس بورد معلقة للغرف مع كرانيش", "u_en": "m²", "u_ar": "م²", "g": 6534, "rem": 6403.3, "dp": 0.02, "done": 130.7}, {"code": "3.08", "en": "Moisture-resistant gypsum ceilings to bathrooms with access panels", "ar": "أسقف جبس بورد مقاوم للرطوبة للحمامات مع فتحات صيانة", "u_en": "m²", "u_ar": "م²", "g": 1247.4, "rem": 1222.5, "dp": 0.02, "done": 24.9}, {"code": "3.09", "en": "Gypsum-board ceilings to corridors with access panels", "ar": "أسقف جبس بورد للممرات مع فتحات صيانة", "u_en": "m²", "u_ar": "م²", "g": 2737.1, "rem": 2682.4, "dp": 0.02, "done": 54.7}, {"code": "3.10", "en": "Feature gypsum ceilings, two levels with cove lighting (lobby, restaurant, prayer, mezzanine)", "ar": "أسقف جبس ديكورية متعددة المستويات مع إضاءة مخفية (بهو، مطعم، مصلى، ميزانين)", "u_en": "m²", "u_ar": "م²", "g": 4334.3, "rem": 4247.6, "dp": 0.02, "done": 86.7}, {"code": "3.11", "en": "Lay-in mineral-fibre 60×60 ceilings to services & kitchen", "ar": "أسقف بلاطات معدنية/معدنية مثقبة 60×60 للخدمات والمطبخ", "u_en": "m²", "u_ar": "م²", "g": 1785.0, "rem": 1749.3, "dp": 0.02, "done": 35.7}], "ar": "الدهانات والأسقف"}, {"en": "Doors, windows & façades", "items": [{"code": "4.01", "en": "Room entrance door, 60-min fire-rated, local factory, incl. frame & ironmongery", "ar": "باب خشب مقاوم للحريق 60 دقيقة لمداخل الغرف 100×220 شامل الإطار والإكسسوارات", "u_en": "no.", "u_ar": "عدد", "g": 297, "rem": 297, "dp": 0, "done": 0}, {"code": "4.02", "en": "Bathroom door WPC 80×220 (moisture-proof)", "ar": "باب حمام WPC/خشب مقاوم للرطوبة 80×220", "u_en": "no.", "u_ar": "عدد", "g": 297, "rem": 297, "dp": 0, "done": 0}, {"code": "4.03", "en": "Steel fire door 90-min to stairs (double leaf) with closer & panic bar", "ar": "باب حديد مقاوم للحريق 90 دقيقة للسلالم (ضلفتين) مع ذراع غلق وقضيب طوارئ", "u_en": "no.", "u_ar": "عدد", "g": 76, "rem": 76, "dp": 0, "done": 0}, {"code": "4.04", "en": "Steel doors to service rooms & shafts", "ar": "أبواب حديد لغرف الخدمات والشفتات", "u_en": "no.", "u_ar": "عدد", "g": 152, "rem": 152, "dp": 0, "done": 0}, {"code": "4.05", "en": "Automatic sliding glass door — main entrance", "ar": "باب زجاج أوتوماتيكي منزلق للمدخل الرئيسي", "u_en": "no.", "u_ar": "عدد", "g": 2, "rem": 2, "dp": 0, "done": 0}, {"code": "4.06", "en": "Double timber doors to restaurant, prayer hall, admin", "ar": "أبواب خشب مزدوجة مزخرفة للمطعم والمصلى والإدارة", "u_en": "no.", "u_ar": "عدد", "g": 12, "rem": 12, "dp": 0, "done": 0}, {"code": "4.07", "en": "Shopfront 12 mm tempered glass with doors", "ar": "واجهات المحلات زجاج سيكوريت 12 مم مع أبواب", "u_en": "m²", "u_ar": "م²", "g": 157.5, "rem": 149.6, "dp": 0.05, "done": 7.9}, {"code": "4.08", "en": "Aluminium windows, thermal-break, double glazed 1.2×1.5 m to rooms", "ar": "نوافذ ألمنيوم قطاع حراري وزجاج مزدوج 1.2×1.5 م للغرف", "u_en": "no.", "u_ar": "عدد", "g": 178, "rem": 169.1, "dp": 0.05, "done": 8.9}, {"code": "4.09", "en": "Stick-system aluminium glazing, reflective double glazed (cylindrical towers & arches) — in lieu of unitized", "ar": "واجهات زجاجية ألمنيوم (قطاعات) زجاج عاكس مزدوج — الأبراج الأسطوانية والأقواس", "u_en": "m²", "u_ar": "م²", "g": 3026, "rem": 2874.7, "dp": 0.05, "done": 151.3}, {"code": "4.10", "en": "GRC panels / textured render with mouldings to front & rear solid façades — in lieu of natural stone", "ar": "تكسية GRC / لياسة بزخارف للواجهتين الأمامية والخلفية", "u_en": "m²", "u_ar": "م²", "g": 3574, "rem": 3216.6, "dp": 0.1, "done": 357.4}, {"code": "4.11", "en": "Atrium skylight, polycarbonate multiwall on steel frame (in lieu of glass)", "ar": "سقف الفناء الداخلي (سكاي لايت) على هيكل معدني", "u_en": "m²", "u_ar": "م²", "g": 190, "rem": 180.5, "dp": 0.05, "done": 9.5}, {"code": "4.12", "en": "Atrium balustrade, painted steel with tempered-glass infill", "ar": "درابزين الفناء الداخلي حديد مع زجاج سيكوريت", "u_en": "lm", "u_ar": "م.ط", "g": 676, "rem": 676, "dp": 0, "done": 0}, {"code": "4.13", "en": "Stair handrail, painted steel", "ar": "درابزين السلالم", "u_en": "lm", "u_ar": "م.ط", "g": 760, "rem": 760, "dp": 0, "done": 0}, {"code": "4.14", "en": "Roof parapet coping (precast)", "ar": "دروة السطح وغطاء حجري (كوبينج)", "u_en": "lm", "u_ar": "م.ط", "g": 196, "rem": 176.4, "dp": 0.1, "done": 19.6}], "ar": "الأبواب والنوافذ والواجهات"}, {"en": "HVAC (ducted split)", "items": [{"code": "5.01", "en": "Ducted split 2 TR inverter (local/Asian brand) for rooms, incl. outdoor unit, install, commission", "ar": "وحدة دكت سبليت 2 طن للغرف (كمبروسر انفرتر) شامل الوحدة الخارجية والتركيب والتشغيل", "u_en": "no.", "u_ar": "عدد", "g": 297, "rem": 297, "dp": 0, "done": 0}, {"code": "5.02", "en": "Ducted split 5 TR for residential corridors", "ar": "وحدة دكت سبليت 5 طن للممرات السكنية", "u_en": "no.", "u_ar": "عدد", "g": 22, "rem": 22, "dp": 0, "done": 0}, {"code": "5.03", "en": "Ducted split / package 10 TR for halls", "ar": "وحدة دكت سبليت/باكج 10 طن للصالات", "u_en": "no.", "u_ar": "عدد", "g": 11, "rem": 11, "dp": 0, "done": 0}, {"code": "5.04", "en": "Ducted split / package 20 TR for lobby, restaurant, prayer hall", "ar": "وحدة دكت سبليت/باكج 20 طن للبهو والمطعم والمصلى", "u_en": "no.", "u_ar": "عدد", "g": 13, "rem": 13, "dp": 0, "done": 0}, {"code": "5.05", "en": "Galvanised sheet-metal ductwork incl. insulation & hangers (3.5 m²/TR)", "ar": "مجاري هواء من الصاج المجلفن شامل العزل والتعليق (3.5 م²/طن)", "u_en": "m²", "u_ar": "م²", "g": 3705.0, "rem": 3705.0, "dp": 0, "done": 0.0}, {"code": "5.06", "en": "Insulated flexible duct", "ar": "مجاري هواء مرنة معزولة", "u_en": "lm", "u_ar": "م.ط", "g": 2348, "rem": 2348, "dp": 0, "done": 0}, {"code": "5.07", "en": "Supply diffusers (linear/square, local aluminium)", "ar": "فتحات تغذية (ديفيوزر خطي/مربع)", "u_en": "no.", "u_ar": "عدد", "g": 1129, "rem": 1129, "dp": 0, "done": 0}, {"code": "5.08", "en": "Return grilles with filter", "ar": "فتحات راجع مع فلتر", "u_en": "no.", "u_ar": "عدد", "g": 510, "rem": 510, "dp": 0, "done": 0}, {"code": "5.09", "en": "Insulated copper refrigerant piping", "ar": "مواسير نحاس معزولة لوحدات التكييف", "u_en": "lm", "u_ar": "م.ط", "g": 9155, "rem": 9155, "dp": 0, "done": 0}, {"code": "5.10", "en": "PVC condensate drain piping", "ar": "مواسير تصريف تكثيف PVC", "u_en": "lm", "u_ar": "م.ط", "g": 2744, "rem": 2744, "dp": 0, "done": 0}, {"code": "5.11", "en": "Digital thermostat linked to key card", "ar": "ثرموستات رقمي مع ربط ببطاقة الغرفة", "u_en": "no.", "u_ar": "عدد", "g": 343, "rem": 343, "dp": 0, "done": 0}, {"code": "5.12", "en": "Fresh-air: ducted intake with filter & inline fan per floor (in lieu of FAHU)", "ar": "تهوية هواء نقي بمراوح ومرشحات لكل دور", "u_en": "no.", "u_ar": "عدد", "g": 19, "rem": 19, "dp": 0, "done": 0}, {"code": "5.13", "en": "Bathroom inline exhaust fan with back-draft damper", "ar": "مراوح شفط حمامات (In-line) مع دامبر", "u_en": "no.", "u_ar": "عدد", "g": 297, "rem": 297, "dp": 0, "done": 0}, {"code": "5.14", "en": "Roof exhaust fans for shafts", "ar": "مراوح شفط علوية على السطح للشفتات", "u_en": "no.", "u_ar": "عدد", "g": 8, "rem": 8, "dp": 0, "done": 0}, {"code": "5.15", "en": "Kitchen hood exhaust fans with fire-rated duct", "ar": "مراوح شفط المطبخ مع مجاري مقاومة للحريق", "u_en": "no.", "u_ar": "عدد", "g": 2, "rem": 2, "dp": 0, "done": 0}, {"code": "5.16", "en": "Parking jet fans", "ar": "مراوح نفاثة (Jet Fans) للمواقف", "u_en": "no.", "u_ar": "عدد", "g": 18, "rem": 18, "dp": 0, "done": 0}, {"code": "5.17", "en": "Parking main exhaust/supply fans with CO control", "ar": "مراوح شفط/تغذية رئيسية للمواقف مع التحكم بأول أكسيد الكربون", "u_en": "no.", "u_ar": "عدد", "g": 6, "rem": 6, "dp": 0, "done": 0}, {"code": "5.18", "en": "Stair pressurisation fans", "ar": "مراوح ضغط السلالم", "u_en": "no.", "u_ar": "عدد", "g": 4, "rem": 4, "dp": 0, "done": 0}, {"code": "5.19", "en": "Atrium smoke-exhaust system", "ar": "نظام شفط دخان الفناء الداخلي", "u_en": "no.", "u_ar": "عدد", "g": 2, "rem": 2, "dp": 0, "done": 0}, {"code": "5.20", "en": "Fire & smoke dampers", "ar": "دامبرات حريق ودخان", "u_en": "no.", "u_ar": "عدد", "g": 76, "rem": 76, "dp": 0, "done": 0}], "ar": "التكييف والتهوية (دكت سبليت)"}, {"en": "Fire fighting", "items": [{"code": "6.01", "en": "Sprinkler head (pendent/concealed) light hazard, incl. drop", "ar": "رشاش حريق (Pendent/Concealed) خطورة خفيفة شامل التوصيل", "u_en": "no.", "u_ar": "عدد", "g": 1856, "rem": 1670.4, "dp": 0.1, "done": 185.6}, {"code": "6.02", "en": "Sprinkler head (upright) ordinary hazard — parking & kitchen", "ar": "رشاش حريق (Upright) خطورة عادية — مواقف ومطبخ", "u_en": "no.", "u_ar": "عدد", "g": 643, "rem": 578.7, "dp": 0.1, "done": 64.3}, {"code": "6.03", "en": "Black-steel Sch.40 branch pipes 1\"–2\", painted", "ar": "مواسير فرعية للرشاشات حديد أسود Sch.40 مقاسات 1\"–2\" مدهونة", "u_en": "lm", "u_ar": "م.ط", "g": 7996.8, "rem": 7197.1, "dp": 0.1, "done": 799.7}, {"code": "6.04", "en": "Floor mains 3\"–4\"", "ar": "مواسير رئيسية 3\"–4\" في الأدوار", "u_en": "lm", "u_ar": "م.ط", "g": 2280, "rem": 2052, "dp": 0.1, "done": 228.0}, {"code": "6.05", "en": "Wet risers 6\" (2 no.)", "ar": "صواعد رئيسية 6\" (رطبة) عدد 2", "u_en": "lm", "u_ar": "م.ط", "g": 144, "rem": 129.6, "dp": 0.1, "done": 14.4}, {"code": "6.06", "en": "Fire hose cabinet with 30 m reel & extinguisher", "ar": "صندوق حريق (FHC) بخرطوم 30 م وطفاية", "u_en": "no.", "u_ar": "عدد", "g": 44, "rem": 39.6, "dp": 0.1, "done": 4.4}, {"code": "6.07", "en": "2.5\" landing valves in stairs", "ar": "محابس هبوط 2.5\" في السلالم", "u_en": "no.", "u_ar": "عدد", "g": 76, "rem": 68.4, "dp": 0.1, "done": 7.6}, {"code": "6.08", "en": "Zone control assembly with flow switch & supervised valve", "ar": "محطة تحكم مناطق (Zone Control) مع مفتاح تدفق ومحبس مراقب", "u_en": "no.", "u_ar": "عدد", "g": 38, "rem": 34.2, "dp": 0.1, "done": 3.8}, {"code": "6.09", "en": "UL/FM fire pump set (750 GPM electric + diesel + jockey) with controllers", "ar": "مجموعة مضخات حريق UL/FM (كهربائية 750 GPM + ديزل + جوكي) مع لوحات التحكم", "u_en": "set", "u_ar": "مجموعة", "g": 1, "rem": 0.9, "dp": 0.1, "done": 0.1}, {"code": "6.10", "en": "Civil Defense Siamese connection", "ar": "وصلة الدفاع المدني (سيامي)", "u_en": "no.", "u_ar": "عدد", "g": 2, "rem": 1.8, "dp": 0.1, "done": 0.2}, {"code": "6.11", "en": "Fire extinguishers (6 kg DCP & CO2)", "ar": "طفايات حريق (بودرة 6 كجم و CO2)", "u_en": "no.", "u_ar": "عدد", "g": 199, "rem": 179.1, "dp": 0.1, "done": 19.9}, {"code": "6.12", "en": "Wet-chemical system for kitchen hoods", "ar": "نظام إطفاء كيميائي رطب لشفاطات المطبخ", "u_en": "system", "u_ar": "نظام", "g": 1, "rem": 0.9, "dp": 0.1, "done": 0.1}, {"code": "6.13", "en": "FM-200 system for main electrical room", "ar": "نظام إطفاء FM-200 لغرفة الكهرباء الرئيسية", "u_en": "system", "u_ar": "نظام", "g": 1, "rem": 0.9, "dp": 0.1, "done": 0.1}], "ar": "مكافحة الحريق"}, {"en": "Plumbing & sanitary ware", "items": [{"code": "7.01", "en": "WC floor-mounted with cistern (local/Asian brand)", "ar": "مرحاض أرضي/معلق مع خزان مخفي", "u_en": "no.", "u_ar": "عدد", "g": 337, "rem": 320.1, "dp": 0.05, "done": 16.9}, {"code": "7.02", "en": "Wash basin on granite counter with mixer", "ar": "مغسلة مع كاونتر رخام وخلاط", "u_en": "no.", "u_ar": "عدد", "g": 327, "rem": 310.6, "dp": 0.05, "done": 16.4}, {"code": "7.03", "en": "Shower set (mixer + head) with tiled tray/linear drain and glass screen", "ar": "طقم دش (خلاط حراري + رأس دش) مع حوض/صرف خطي وحاجز زجاج", "u_en": "no.", "u_ar": "عدد", "g": 297, "rem": 282.1, "dp": 0.05, "done": 14.9}, {"code": "7.04", "en": "Bidet spray (shattaf)", "ar": "شطاف حمام", "u_en": "no.", "u_ar": "عدد", "g": 337, "rem": 320.1, "dp": 0.05, "done": 16.9}, {"code": "7.05", "en": "Electric water heater 50 L", "ar": "سخان مياه كهربائي 50 لتر", "u_en": "no.", "u_ar": "عدد", "g": 297, "rem": 282.1, "dp": 0.05, "done": 14.9}, {"code": "7.06", "en": "Bathroom accessories set + mirror", "ar": "طقم إكسسوارات حمام (مناشف، ورق، صابون) + مرآة", "u_en": "set", "u_ar": "مجموعة", "g": 297, "rem": 282.1, "dp": 0.05, "done": 14.9}, {"code": "7.07", "en": "Stainless-steel floor drain", "ar": "صفاية أرضية ستانلس", "u_en": "no.", "u_ar": "عدد", "g": 674, "rem": 640.3, "dp": 0.05, "done": 33.7}, {"code": "7.08", "en": "Ablution stations (tap + seat) for prayer floor", "ar": "وحدات وضوء (حنفية + مقعد) للمصلى", "u_en": "no.", "u_ar": "عدد", "g": 30, "rem": 28.5, "dp": 0.05, "done": 1.5}, {"code": "7.09", "en": "PPR water supply pipes incl. fittings & insulation", "ar": "مواسير تغذية PPR شاملة القطع والعزل", "u_en": "lm", "u_ar": "م.ط", "g": 8025, "rem": 7623.8, "dp": 0.05, "done": 401.2}, {"code": "7.10", "en": "UPVC horizontal drainage pipes", "ar": "مواسير صرف UPVC أفقية", "u_en": "lm", "u_ar": "م.ط", "g": 3964, "rem": 3765.8, "dp": 0.05, "done": 198.2}, {"code": "7.11", "en": "UPVC soil & vent stacks 4\"–6\"", "ar": "صواعد صرف وتهوية رأسية UPVC 4\"–6\"", "u_en": "lm", "u_ar": "م.ط", "g": 852, "rem": 809.4, "dp": 0.05, "done": 42.6}, {"code": "7.12", "en": "Variable-speed booster pump set", "ar": "مجموعة مضخات رفع ضغط (Booster) بتردد متغير", "u_en": "set", "u_ar": "مجموعة", "g": 1, "rem": 0.9, "dp": 0.05, "done": 0.1}, {"code": "7.13", "en": "Transfer pumps ground → roof tank", "ar": "مضخات نقل من الخزان الأرضي للعلوي", "u_en": "no.", "u_ar": "عدد", "g": 2, "rem": 1.9, "dp": 0.05, "done": 0.1}, {"code": "7.14", "en": "Basement sump pumps", "ar": "مضخات غاطسة لبيارة البدروم", "u_en": "no.", "u_ar": "عدد", "g": 2, "rem": 1.9, "dp": 0.05, "done": 0.1}, {"code": "7.15", "en": "GRP sectional roof tank", "ar": "خزان علوي فيبرجلاس GRP مقسم", "u_en": "m³", "u_ar": "م³", "g": 60, "rem": 57, "dp": 0.05, "done": 3.0}, {"code": "7.16", "en": "Kitchen grease trap", "ar": "مصيدة شحوم للمطبخ", "u_en": "no.", "u_ar": "عدد", "g": 1, "rem": 0.9, "dp": 0.05, "done": 0.1}, {"code": "7.17", "en": "External manholes", "ar": "غرف تفتيش خارجية", "u_en": "no.", "u_ar": "عدد", "g": 6, "rem": 5.7, "dp": 0.05, "done": 0.3}], "ar": "السباكة والأدوات الصحية"}, {"en": "Electrical & ELV", "items": [{"code": "8.01", "en": "Main LV switchboard (MDB) 4000 A with metering — local panel builder", "ar": "لوحة توزيع رئيسية LV (MDB) 4000A مع عدادات", "u_en": "no.", "u_ar": "عدد", "g": 1, "rem": 0.9, "dp": 0.1, "done": 0.1}, {"code": "8.02", "en": "Floor sub-main distribution boards (SMDB)", "ar": "لوحات توزيع فرعية للأدوار (SMDB)", "u_en": "no.", "u_ar": "عدد", "g": 19, "rem": 17.1, "dp": 0.1, "done": 1.9}, {"code": "8.03", "en": "Room distribution board", "ar": "لوحة توزيع للغرفة (DB)", "u_en": "no.", "u_ar": "عدد", "g": 297, "rem": 267.3, "dp": 0.1, "done": 29.7}, {"code": "8.04", "en": "Vertical busduct 1600 A", "ar": "قضبان توزيع رأسية (Busduct) 1600A", "u_en": "lm", "u_ar": "م.ط", "g": 152, "rem": 136.8, "dp": 0.1, "done": 15.2}, {"code": "8.05", "en": "XLPE feeder & sub-main cables", "ar": "كابلات تغذية رئيسية وفرعية XLPE", "u_en": "lm", "u_ar": "م.ط", "g": 2850, "rem": 2565, "dp": 0.1, "done": 285.0}, {"code": "8.06", "en": "Lighting points incl. wiring & conduit", "ar": "نقاط إنارة شاملة الأسلاك والمواسير", "u_en": "point", "u_ar": "نقطة", "g": 5163, "rem": 4646.7, "dp": 0.1, "done": 516.3}, {"code": "8.07", "en": "LED fittings (downlights / panels / battens)", "ar": "وحدات إنارة LED (داون لايت/لوحات/خطية)", "u_en": "no.", "u_ar": "عدد", "g": 5163, "rem": 4646.7, "dp": 0.1, "done": 516.3}, {"code": "8.08", "en": "Socket-outlet points incl. wiring", "ar": "نقاط أفياش شاملة الأسلاك", "u_en": "point", "u_ar": "نقطة", "g": 3321, "rem": 2988.9, "dp": 0.1, "done": 332.1}, {"code": "8.09", "en": "Room key-card switch", "ar": "مفتاح بطاقة الغرفة (Key Card Switch)", "u_en": "no.", "u_ar": "عدد", "g": 297, "rem": 267.3, "dp": 0.1, "done": 29.7}, {"code": "8.10", "en": "Self-contained emergency lights", "ar": "إنارة طوارئ ذاتية البطارية", "u_en": "no.", "u_ar": "عدد", "g": 1191, "rem": 1071.9, "dp": 0.1, "done": 119.1}, {"code": "8.11", "en": "Illuminated exit signs", "ar": "لوحات مخارج مضيئة (Exit)", "u_en": "no.", "u_ar": "عدد", "g": 152, "rem": 136.8, "dp": 0.1, "done": 15.2}, {"code": "8.12", "en": "Standby diesel generator 1000 kVA with fuel tank & ATS (life-safety + essential loads)", "ar": "مولد احتياطي ديزل 1000 KVA مع خزان وقود و ATS", "u_en": "set", "u_ar": "مجموعة", "g": 1, "rem": 0.9, "dp": 0.1, "done": 0.1}, {"code": "8.13", "en": "Earthing & lightning protection", "ar": "نظام تأريض ومانعة صواعق", "u_en": "LS", "u_ar": "مقطوعية", "g": 1, "rem": 0.9, "dp": 0.1, "done": 0.1}, {"code": "8.14", "en": "Addressable fire alarm: main panel + repeater", "ar": "نظام إنذار حريق معنون: لوحة رئيسية + لوحة مكررة", "u_en": "system", "u_ar": "نظام", "g": 1, "rem": 0.9, "dp": 0.1, "done": 0.1}, {"code": "8.15", "en": "Addressable smoke detectors", "ar": "كواشف دخان معنونة", "u_en": "no.", "u_ar": "عدد", "g": 567, "rem": 510.3, "dp": 0.1, "done": 56.7}, {"code": "8.16", "en": "Heat detectors (parking & kitchen)", "ar": "كواشف حرارة (مواقف ومطبخ)", "u_en": "no.", "u_ar": "عدد", "g": 122, "rem": 109.8, "dp": 0.1, "done": 12.2}, {"code": "8.17", "en": "Manual call points", "ar": "نقاط إنذار يدوية", "u_en": "no.", "u_ar": "عدد", "g": 76, "rem": 68.4, "dp": 0.1, "done": 7.6}, {"code": "8.18", "en": "Sounder-strobes / voice-evacuation speakers", "ar": "صفارات مع وميض / سماعات إخلاء صوتي", "u_en": "no.", "u_ar": "عدد", "g": 411, "rem": 369.9, "dp": 0.1, "done": 41.1}, {"code": "8.19", "en": "IP CCTV cameras with NVR, 30-day storage", "ar": "كاميرات مراقبة IP مع NVR وتخزين 30 يوم", "u_en": "no.", "u_ar": "عدد", "g": 134, "rem": 120.6, "dp": 0.1, "done": 13.4}, {"code": "8.20", "en": "Cat6 data points", "ar": "نقاط بيانات Cat6", "u_en": "point", "u_ar": "نقطة", "g": 497, "rem": 447.3, "dp": 0.1, "done": 49.7}, {"code": "8.21", "en": "WiFi access points", "ar": "نقاط وصول WiFi", "u_en": "no.", "u_ar": "عدد", "g": 115, "rem": 103.5, "dp": 0.1, "done": 11.5}, {"code": "8.22", "en": "IPTV points", "ar": "نقاط تلفزيون IPTV", "u_en": "point", "u_ar": "نقطة", "g": 347, "rem": 312.3, "dp": 0.1, "done": 34.7}, {"code": "8.23", "en": "RFID smart door locks with encoder", "ar": "أقفال أبواب ذكية RFID مع نظام البرمجة", "u_en": "no.", "u_ar": "عدد", "g": 317, "rem": 285.3, "dp": 0.1, "done": 31.7}, {"code": "8.24", "en": "Public address / background music speakers", "ar": "نظام صوت عام وموسيقى خلفية", "u_en": "no.", "u_ar": "عدد", "g": 270, "rem": 243, "dp": 0.1, "done": 27.0}, {"code": "8.25", "en": "Server room & core network (switch, firewall, racks)", "ar": "غرفة خوادم وشبكة رئيسية (Core Switch، Firewall، رفوف)", "u_en": "LS", "u_ar": "مقطوعية", "g": 1, "rem": 0.9, "dp": 0.1, "done": 0.1}], "ar": "الكهرباء والتيار الخفيف"}, {"en": "Lifts", "items": [{"code": "9.01", "en": "Passenger lift 1600 kg (21 pers.) 2.5 m/s, 20 stops — Asian/regional brand", "ar": "مصعد ركاب 1600 كجم (21 شخص) سرعة 2.5 م/ث — 20 وقفة", "u_en": "no.", "u_ar": "عدد", "g": 6, "rem": 6, "dp": 0, "done": 0}, {"code": "9.02", "en": "Service / firefighting lift 2000 kg, 20 stops", "ar": "مصعد خدمة/إطفاء 2000 كجم — 20 وقفة", "u_en": "no.", "u_ar": "عدد", "g": 2, "rem": 2, "dp": 0, "done": 0}, {"code": "9.03", "en": "Dumbwaiter for restaurant", "ar": "مصعد طعام (Dumbwaiter) للمطعم", "u_en": "no.", "u_ar": "عدد", "g": 1, "rem": 1, "dp": 0, "done": 0}], "ar": "المصاعد"}, {"en": "Interior decoration", "items": [{"code": "10.01", "en": "Lobby feature walls: porcelain slab / MDF veneer cladding with lighting", "ar": "تكسية جدران البهو مع إضاءة", "u_en": "m²", "u_ar": "م²", "g": 320, "rem": 320, "dp": 0, "done": 0}, {"code": "10.02", "en": "Reception counter, porcelain & MDF, 12 m long", "ar": "كاونتر استقبال مصمم رخام وخشب طول 12 م", "u_en": "no.", "u_ar": "عدد", "g": 1, "rem": 1, "dp": 0, "done": 0}, {"code": "10.03", "en": "Main chandeliers — lobby & atrium", "ar": "ثريا رئيسية للبهو والفناء", "u_en": "no.", "u_ar": "عدد", "g": 2, "rem": 2, "dp": 0, "done": 0}, {"code": "10.04", "en": "Lift-lobby walls, marble-look porcelain, all floors", "ar": "تكسية جدران بهو المصاعد لكل الأدوار", "u_en": "m²", "u_ar": "م²", "g": 950, "rem": 950, "dp": 0, "done": 0}, {"code": "10.05", "en": "Bed-head wall panel with feature wallpaper per room", "ar": "لوحة رأس السرير مع ورق جدران مميز لكل غرفة", "u_en": "room", "u_ar": "غرفة", "g": 297, "rem": 297, "dp": 0, "done": 0}, {"code": "10.06", "en": "Blackout + sheer curtains on manual track", "ar": "ستائر بلاك أوت + شيفون مع مجاري كهربائية/يدوية", "u_en": "m²", "u_ar": "م²", "g": 2182, "rem": 2182, "dp": 0, "done": 0}, {"code": "10.07", "en": "Restaurant wall cladding & buffet backdrop", "ar": "تكسية جدران المطعم وكاونترات البوفيه", "u_en": "m²", "u_ar": "م²", "g": 250, "rem": 250, "dp": 0, "done": 0}, {"code": "10.08", "en": "Buffet counters", "ar": "كاونتر بوفيه", "u_en": "lm", "u_ar": "م.ط", "g": 30, "rem": 30, "dp": 0, "done": 0}, {"code": "10.09", "en": "Prayer-hall wall cladding (MDF) with decorative mihrab", "ar": "تكسية جدران المصلى خشب مع محراب مزخرف", "u_en": "m²", "u_ar": "م²", "g": 220, "rem": 220, "dp": 0, "done": 0}, {"code": "10.10", "en": "Quran shelves & shoe racks for prayer hall", "ar": "رفوف مصاحف ودواليب أحذية للمصلى", "u_en": "no.", "u_ar": "عدد", "g": 40, "rem": 40, "dp": 0, "done": 0}, {"code": "10.11", "en": "Interior wayfinding signage & room numbers", "ar": "لوحات إرشادية داخلية (Wayfinding) وأرقام الغرف", "u_en": "LS", "u_ar": "مقطوعية", "g": 1, "rem": 1, "dp": 0, "done": 0}], "ar": "الديكورات الداخلية"}, {"en": "Furniture & equipment (FF&E)", "items": [{"code": "11.01", "en": "Single bed 120×200 with medical mattress (local manufacture)", "ar": "سرير مفرد 120×200 مع مرتبة طبية", "u_en": "no.", "u_ar": "عدد", "g": 891, "rem": 891, "dp": 0, "done": 0}, {"code": "11.02", "en": "Bedside table", "ar": "كومودينو جانبي", "u_en": "no.", "u_ar": "عدد", "g": 594, "rem": 594, "dp": 0, "done": 0}, {"code": "11.03", "en": "Wardrobe 3-door with electronic safe", "ar": "دولاب ملابس 3 أبواب مع خزنة إلكترونية", "u_en": "no.", "u_ar": "عدد", "g": 297, "rem": 297, "dp": 0, "done": 0}, {"code": "11.04", "en": "Writing desk + chair + luggage rack", "ar": "طاولة كتابة مع كرسي + حامل حقائب", "u_en": "set", "u_ar": "مجموعة", "g": 297, "rem": 297, "dp": 0, "done": 0}, {"code": "11.05", "en": "43\" smart TV with bracket", "ar": "تلفزيون 43 بوصة ذكي مع حامل", "u_en": "no.", "u_ar": "عدد", "g": 297, "rem": 297, "dp": 0, "done": 0}, {"code": "11.06", "en": "Mini fridge + kettle + hospitality tray", "ar": "ثلاجة صغيرة + غلاية + صينية ضيافة", "u_en": "set", "u_ar": "مجموعة", "g": 297, "rem": 297, "dp": 0, "done": 0}, {"code": "11.07", "en": "Full-length mirror + lounge chair", "ar": "مرآة كاملة + كرسي استرخاء", "u_en": "set", "u_ar": "مجموعة", "g": 297, "rem": 297, "dp": 0, "done": 0}, {"code": "11.08", "en": "Linen (sheets, pillows, towels) — 3 sets per bed", "ar": "بياضات (ملايات، مخدات، مناشف) — 3 أطقم لكل سرير", "u_en": "set", "u_ar": "مجموعة", "g": 2673, "rem": 2673, "dp": 0, "done": 0}, {"code": "11.09", "en": "Lobby & mezzanine sofa sets", "ar": "أطقم كنب واستراحة للبهو والميزانين", "u_en": "set", "u_ar": "مجموعة", "g": 24, "rem": 24, "dp": 0, "done": 0}, {"code": "11.10", "en": "Restaurant table for 4 + 4 chairs", "ar": "طاولة مطعم 4 أشخاص مع 4 كراسي", "u_en": "set", "u_ar": "مجموعة", "g": 143, "rem": 143, "dp": 0, "done": 0}, {"code": "11.11", "en": "Commercial kitchen equipment (600 covers) incl. hoods & cold rooms — local fabrication", "ar": "تجهيزات المطبخ التجاري الكاملة (600 وجبة)", "u_en": "LS", "u_ar": "مقطوعية", "g": 1, "rem": 1, "dp": 0, "done": 0}, {"code": "11.12", "en": "Hotel laundry equipment", "ar": "تجهيزات المغسلة الفندقية", "u_en": "LS", "u_ar": "مقطوعية", "g": 1, "rem": 1, "dp": 0, "done": 0}, {"code": "11.13", "en": "Housekeeping trolleys, luggage carts, back-of-house items", "ar": "عربات تدبير منزلي وحقائب وتجهيزات خلفية", "u_en": "LS", "u_ar": "مقطوعية", "g": 1, "rem": 1, "dp": 0, "done": 0}, {"code": "11.14", "en": "Front office & admin furniture, PCs and PMS software", "ar": "تجهيزات مكتب الاستقبال والإدارة (أثاث + أجهزة + نظام PMS)", "u_en": "LS", "u_ar": "مقطوعية", "g": 1, "rem": 1, "dp": 0, "done": 0}], "ar": "الأثاث والتجهيزات"}, {"en": "External works", "items": [{"code": "12.01", "en": "Interlock paving to both frontages", "ar": "أرصفة حجر/إنترلوك أمام الواجهتين", "u_en": "m²", "u_ar": "م²", "g": 500, "rem": 500, "dp": 0, "done": 0}, {"code": "12.02", "en": "Illuminated hotel name sign on façade & roof", "ar": "لوحة اسم الفندق المضيئة على الواجهة والسطح", "u_en": "LS", "u_ar": "مقطوعية", "g": 1, "rem": 1, "dp": 0, "done": 0}, {"code": "12.03", "en": "Main entrance canopy", "ar": "مظلة المدخل الرئيسي", "u_en": "LS", "u_ar": "مقطوعية", "g": 1, "rem": 1, "dp": 0, "done": 0}, {"code": "12.04", "en": "Entrance planters & landscaping", "ar": "تنسيق مداخل وزراعة أحواض", "u_en": "LS", "u_ar": "مقطوعية", "g": 1, "rem": 1, "dp": 0, "done": 0}], "ar": "الأعمال الخارجية"}];
+const fmt=n=>n==null?'':Number(n).toLocaleString('en-US',{maximumFractionDigits:n<100&&n%1?1:0});
+let FLT='all',Q='';
+function drawBoq(){
+ const box=$('#boqbox'); if(!box) return;
+ const ql=Q.trim().toLowerCase(); let html='';
+ BOQ.forEach((dv,di)=>{
+  const items=dv.items.filter(it=>(FLT==='all'||(FLT==='done'?it.done>0:it.rem>0))&&(!ql||(it.ar+' '+it.en+' '+it.code).toLowerCase().includes(ql)));
+  if(!items.length) return;
+  const H=L==='ar'?['البند','الوصف','الوحدة','الإجمالي','المنجز','المتبقي','الإنجاز']:['Item','Description','Unit','Gross','Completed','Remaining','Done'];
+  html+=`<details class="div" ${ql||di===0?'open':''}><summary><span>${di}. ${L==='ar'?dv.ar:dv.en}</span><small>${items.length} ${L==='ar'?'بنداً':'items'}</small></summary><div class="scroll"><table class="stack qt"><thead><tr>${H.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>`+
+  items.map(it=>`<tr><td class="num">${it.code}</td><td>${L==='ar'?(it.ar||it.en):it.en}</td><td class="num">${L==='ar'?it.u_ar:it.u_en}</td><td class="num">${fmt(it.g)}</td><td class="num d">${fmt(it.done)}</td><td class="num r">${fmt(it.rem)}</td><td class="num">${Math.round(it.dp*100)}%</td></tr>`).join('')+`</tbody></table></div></details>`;
+ });
+ box.innerHTML=html||`<p class="note">${L==='ar'?'لا توجد بنود مطابقة.':'No matching items.'}</p>`;
+}
+const GROUPS=[['الهيكل الخرساني','Concrete structure',1],['البلوك','Blockwork',.9],['اللياسة الداخلية','Internal plaster',.6],['لياسة الجدران الجانبية','Side-wall render',.8],['تكسيات الواجهات','Façade cladding',.1],['مكافحة الحريق','Fire fighting',.1],['الكهرباء (تمديدات)','Electrical (conduits)',.1],['النوافذ والزجاج','Windows & glazing',.05],['السباكة','Plumbing',.05],['الصبات الأرضية','Floor screed',.05],['الأسقف المعلقة','False ceilings',.02],['التشطيبات والتكييف والمصاعد والأثاث','Finishes, HVAC, lifts, FF&E',0]];
+function drawQ(){
+ const it=c=>{for(const d of BOQ)for(const i of d.items)if(i.code===c)return i;};
+ const b=it('1.01'),p=it('1.02'); const u=L==='ar'?'م²':'m²';
+ const of=L==='ar'?'من':'of'; $('#k-blk').innerHTML=`${fmt(b.done)} <small>${of} ${fmt(b.g)} ${u}</small>`; $('#k-pls').innerHTML=`${fmt(p.done)} <small>${of} ${fmt(p.g)} ${u}</small>`;
+ $('#k-items').textContent=BOQ.reduce((a,d)=>a+d.items.filter(i=>i.rem>0).length,0);
+ $('#prog-bars').innerHTML=GROUPS.map(g=>`<div class="prow"><span>${L==='ar'?g[0]:g[1]}</span><div class="pbar"><i style="width:${g[2]*100}%"></i></div><b style="text-align:end;font-family:Montserrat,sans-serif">${Math.round(g[2]*100)}%</b></div>`).join('');
+}
+function route(){
+ const h=location.hash.slice(1); const v=(h==='boq'||h==='license'||h==='plans'||h==='plan')?h:'main';
+ for(const id of ['main','boq','license','plans','plan'])$('#v-'+id).hidden=(id!==v);
+ if(v==='plan'){planRO.observe($('#cfchart'));setTimeout(drawPlan,50);}
+ if(v==='main'&&h){const el=document.getElementById(h); if(el) el.scrollIntoView();} else window.scrollTo(0,0);
+ for(const a of document.querySelectorAll('.mnav a'))a.classList.toggle('on',a.getAttribute('href')==='#'+(h||'top')||(v!=='main'&&a.dataset.v===v));
+}
+for(const b of document.querySelectorAll('.flt'))b.addEventListener('click',()=>{FLT=b.dataset.f;for(const x of document.querySelectorAll('.flt'))x.setAttribute('aria-pressed',String(x===b));drawBoq();});
+$('#q').addEventListener('input',e=>{Q=e.target.value;drawBoq();});
+$('#openAll').addEventListener('click',()=>{for(const d of document.querySelectorAll('details.div'))d.open=true;});
+window.addEventListener('hashchange',route);
+async function dl(file,name,msg){
+ const m=$(msg);
+ if(!(window.claude&&window.claude.use)){const real=file.replace('.json','.xlsx');const a=document.createElement('a');a.href=real;a.download=real.split('/').pop();document.body.appendChild(a);a.click();a.remove();return;}
+ try{const dlr=await window.claude.use('downloads'); if(!dlr) throw {code:'unavailable'};
+  let blob; if(file.endsWith('.json')){const j=await (await fetch(file)).json();const bin=atob(j.b64);const u=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);blob=new Blob([u]);} else blob=await (await fetch(file)).blob(); await dlr.save({filename:name,data:blob}); m.textContent=L==='ar'?'تم الحفظ.':'Saved.';}
+ catch(e){m.textContent=(e&&e.code==='declined')?(L==='ar'?'تم الإلغاء.':'Cancelled.'):(L==='ar'?'التنزيل غير متاح هنا.':'Download not available here.');}
+}
+const DLS={'poq-ar':['POQ_AR.json','POQ_فندق_شارع_الحج.xlsx'],'poq-en':['POQ_EN.json','POQ_AlHajj_Street_Hotel.xlsx'],'plan':['PLAN.json','الخطة_الاستثمارية_فندق_شارع_الحج.xlsx']};
+for(const b of document.querySelectorAll('[data-dl]'))b.addEventListener('click',()=>{const d=DLS[b.dataset.dl];const msg=b.closest('.banner')?('#'+(b.closest('.banner').querySelector('.msg')||{id:'dlmsg'}).id):'#dlmsg';dl(d[0],d[1],msg);});
+$('#dlLIC').addEventListener('click',()=>dl('building_permit.pdf','رخصة_البناء.pdf','#dlmsg2'));
+if(!(window.claude&&window.claude.use)){$('#dlrow2').hidden=false;$('#dlDWG').hidden=false;}
+else{window.claude.use('downloads').then(d=>{if(d){$('#dlrow2').hidden=false;$('#dlDWG').hidden=false;}}).catch(()=>{});}
+
+const SHEETS=[{"n": 0, "f": "dwg/d-05.jpg", "ar": "جدول البيانات والمسطحات", "en": "Data & area schedule"}, {"n": 1, "f": "dwg/d-01.jpg", "ar": "الموقع العام", "en": "Site plan"}, {"n": 2, "f": "dwg/d-03.jpg", "ar": "الخزانات الأرضية", "en": "Ground tanks"}, {"n": 3, "f": "dwg/d-06.jpg", "ar": "دور البدروم", "en": "Basement"}, {"n": 4, "f": "dwg/d-07.jpg", "ar": "الدور الأرضي", "en": "Ground floor"}, {"n": 5, "f": "dwg/d-08.jpg", "ar": "دور الميزانين", "en": "Mezzanine"}, {"n": 6, "f": "dwg/d-16.jpg", "ar": "دور المواقف الأول", "en": "Parking level 1"}, {"n": 7, "f": "dwg/d-10.jpg", "ar": "دور المواقف الثاني", "en": "Parking level 2"}, {"n": 8, "f": "dwg/d-09.jpg", "ar": "دور المواقف الثالث", "en": "Parking level 3"}, {"n": 9, "f": "dwg/d-15.jpg", "ar": "دور المطعم", "en": "Restaurant floor"}, {"n": 10, "f": "dwg/d-12.jpg", "ar": "دور المصلى", "en": "Prayer floor"}, {"n": 11, "f": "dwg/d-11.jpg", "ar": "دور الخدمات", "en": "Services floor"}, {"n": 12, "f": "dwg/d-14.jpg", "ar": "الدور المتكرر (1–8)", "en": "Typical floors 1–8"}, {"n": 13, "f": "dwg/d-13.jpg", "ar": "الدور التاسع المتكرر", "en": "Typical floor 9"}, {"n": 14, "f": "dwg/d-02.jpg", "ar": "الدور العاشر (الأخير)", "en": "Floor 10 (top)"}, {"n": 15, "f": "dwg/d-04.jpg", "ar": "السطح", "en": "Roof plan"}]; let SI=0;
+function drawPlans(){
+ $('#slist').innerHTML=SHEETS.map((x,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===SI}"><b>${x.n}</b><span>${L==='ar'?x.ar:x.en}</span></button>`).join('');
+ const x=SHEETS[SI]; $('#stitle').textContent=(L==='ar'?'لوحة ':'Sheet ')+x.n+' — '+(L==='ar'?x.ar:x.en);
+ const im=$('#simg'); if(im.getAttribute('src')!==x.f) im.src=x.f; im.alt=x.en;
+}
+$('#slist').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;SI=+b.dataset.i;drawPlans();});
+$('#sprev').addEventListener('click',()=>{SI=(SI+SHEETS.length-1)%SHEETS.length;drawPlans();});
+$('#snext').addEventListener('click',()=>{SI=(SI+1)%SHEETS.length;drawPlans();});
+const zt=()=>{$('#viewer').classList.toggle('z');};
+$('#szoom').addEventListener('click',zt);$('#viewer').addEventListener('click',zt);
+$('#dlDWG').addEventListener('click',()=>dl('architectural_drawings.pdf','المخططات_المعمارية_فندق_شارع_الحج.pdf','#dlmsg3'));
+function runModel(o){
+ const yrs=o.term, rows=[]; let cum=0;
+ for(let y=1;y<=yrs;y++){
+  const ramp=y<=o.free?0:(y===o.free+1?o.ramp3:(y===o.free+2?o.ramp4:1));
+  const rooms=o.rooms0+(y>=o.addyear?o.roomsadd:0), pil=o.pil0+(y>=o.addyear?o.piladd:0), idx=Math.pow(1+o.grow,y-1);
+  const hajj=pil*o.hajjrate*o.hajjfill*idx*ramp, ram=rooms*o.ramn*o.ramocc*o.ramadr*idx*ramp, off=rooms*o.offn*o.offocc*o.offadr*idx*ramp;
+  const oth=(hajj+ram+off)*o.other, shop=o.shops*idx*(y>o.free?1:0), rev=hajj+ram+off+oth+shop;
+  const opex=rev*o.opexPct, gop=rev-opex, rent=y>o.free?o.rent*Math.pow(1+o.resc,Math.floor((y-o.free-1)/5)):0, ffe=rev*o.ffe;
+  const np=gop-rent-ffe;
+  const cx=o.capex*(y===1?0.6:y===2?0.4:0)+(o.capex_add+o.struct)*(y===2||y===3?0.5:0)+o.preop*(y===2?1:0)+(o.capex+o.capex_add)*o.refurb*((y===12||y===22)?1:0);
+  const cf=np-cx; cum+=cf; rows.push({y,rooms,pil,hajj,ram,off,oth,shop,rev,opex,gop,rent,ffe,np,cx,cf,cum});
+ }
+ const cfs=rows.map(r=>r.cf); const irr=(()=>{let lo=-0.9,hi=1;const npv=r=>cfs.reduce((a,c,i)=>a+c/Math.pow(1+r,i+1),0);for(let k=0;k<100;k++){const m=(lo+hi)/2;npv(m)>0?lo=m:hi=m;}return (lo+hi)/2;})();
+ const npv=cfs.reduce((a,c,i)=>a+c/Math.pow(1+o.disc,i+1),0);
+ const pb=(rows.find(r=>r.cum>=0)||{}).y||null;
+ const inv=rows.reduce((a,r)=>a+r.cx,0), stab=rows.filter(r=>r.y>=5), avgnp=stab.reduce((a,r)=>a+r.np,0)/stab.length;
+ return {rows,irr,npv,pb,inv,avgnp,rentTot:rows.reduce((a,r)=>a+r.rent,0),cfTot:rows.reduce((a,r)=>a+r.cf,0),y5:rows[4]};
+}
+const BASE={free:2,rent:2250000,resc:0,rooms0:297,pil0:1600,hajjrate:2500,hajjfill:.95,ramn:30,ramocc:.9,ramadr:500,offn:290,offocc:.55,offadr:200,shops:360000,other:.05,grow:.02,ramp3:.75,ramp4:.9,opexPct:.55,ffe:.03,capex:35100000,preop:1500000,refurb:.10,disc:.10};
+const S20=Object.assign({},BASE,{term:20,roomsadd:0,piladd:0,addyear:99,capex_add:0,struct:0});
+const S30=Object.assign({},BASE,{term:30,roomsadd:160,piladd:800,addyear:4,capex_add:5*1410.52*3600,struct:1500000});
+
+let SC='20';
+const SVC=[['المسجد الحرام','Masjid Al-Haram','8.9 km · 11 min'],['جبل النور (غار حراء)','Jabal Al-Nour (Hira)','6.1 km · 8 min'],['ميقات التنعيم','Al-Taneem miqat','6.2 km · 6 min'],['الجمرات — منى','Jamarat — Mina','10.2 km · 13 min'],['مزدلفة','Muzdalifah','15.1 km · 16 min'],['عرفات','Arafat','26.7 km · 31 min'],['قطار الحرمين — الرصيفة','Haramain train — Al-Rusaifah','13.1 km · 15 min'],['مطار جدة','Jeddah airport','100 km · 71 min'],['شقق فندقية قائمة على شارع الحج','Existing hotel-apartment towers on Al-Hajj St','—']];
+const M_=n=>(n/1e6).toLocaleString('en-US',{maximumFractionDigits:1})+(L==='ar'?' م':' M');
+const N_=n=>Math.round(n).toLocaleString('en-US');
+function opts(){const g=id=>+document.getElementById(id).value;
+ const ov={rent:g('c-rent'),capex:g('c-capex'),hajjrate:g('c-hajj'),offocc:g('c-occ')/100,offadr:g('c-adr'),ramadr:g('c-ram')};
+ $('#o-hajj').textContent=N_(ov.hajjrate)+(L==='ar'?' ر.س/حاج':' SAR/pilgrim');$('#o-occ').textContent=Math.round(ov.offocc*100)+'%';$('#o-adr').textContent=ov.offadr+(L==='ar'?' ر.س':' SAR');$('#o-ram').textContent=ov.ramadr+(L==='ar'?' ر.س':' SAR');
+ return [Object.assign({},S20,ov),Object.assign({},S30,ov)];}
+function drawPlan(){
+ if(!$('#cmp')) return; const [o20,o30]=opts(); const a=runModel(o20), b=runModel(o30);
+ const T=L==='ar'?['المؤشر','20 سنة','30 سنة']:['Metric','20 years','30 years'];
+ const rows=[[L==='ar'?'إجمالي الاستثمار (شامل التجديد)':'Total investment (incl. refurbishment)',M_(a.inv),M_(b.inv)],
+ [L==='ar'?'إيرادات السنة 5':'Year-5 revenue',M_(a.y5.rev),M_(b.y5.rev)],
+ [L==='ar'?'مصروفات تشغيلية السنة 5':'Year-5 operating costs',M_(a.y5.opex),M_(b.y5.opex)],
+ [L==='ar'?'الإيجار السنوي للمالك':'Annual rent to owner',M_(o20.rent),M_(o30.rent)],
+ [L==='ar'?'صافي الربح السنوي — السنة 5':'Net annual profit — year 5',M_(a.y5.np),M_(b.y5.np),1],
+ [L==='ar'?'متوسط صافي الربح السنوي (من السنة 5)':'Average net annual profit (year 5+)',M_(a.avgnp),M_(b.avgnp),1],
+ [L==='ar'?'صافي التدفقات للمستثمر خلال العقد':'Investor net cash over the term',M_(a.cfTot),M_(b.cfTot)],
+ [L==='ar'?'معدل العائد الداخلي IRR':'IRR',(a.irr*100).toFixed(1)+'%',(b.irr*100).toFixed(1)+'%',1],
+ [L==='ar'?'صافي القيمة الحالية @10%':'NPV @10%',M_(a.npv),M_(b.npv)],
+ [L==='ar'?'سنة استرداد رأس المال':'Payback year',a.pb||'—',b.pb||'—',1],
+ [L==='ar'?'إجمالي الإيجار للمالك':'Total rent to owner',M_(a.rentTot),M_(b.rentTot)]];
+ $('#cmp').innerHTML=`<thead><tr>${T.map(t=>`<th>${t}</th>`).join('')}</tr></thead><tbody>`+rows.map(r=>`<tr class="${r[3]?'hl':''}"><td>${r[0]}</td><td class="v">${r[1]}</td><td class="v">${r[2]}</td></tr>`).join('')+'</tbody>';
+ // chart
+ const svg=$('#cfchart'); const W=svg.clientWidth||600,H=svg.clientHeight||320,p={l:56,r:14,t:16,b:30};
+ const all=[...a.rows.map(r=>r.cum),...b.rows.map(r=>r.cum)]; const mn=Math.min(0,...all), mx=Math.max(...all);
+ const X=y=>p.l+(y-1)/29*(W-p.l-p.r), Y=v=>p.t+(mx-v)/(mx-mn)*(H-p.t-p.b);
+ const rtl=false; const XX=X;
+ const path=rs=>rs.map((r,i)=>(i?'L':'M')+XX(r.y).toFixed(1)+','+Y(r.cum).toFixed(1)).join('');
+ let g='';const step=Math.pow(10,Math.floor(Math.log10((mx-mn)/4)));const st=Math.ceil((mx-mn)/4/step)*step;
+ for(let v=Math.ceil(mn/st)*st;v<=mx;v+=st){g+=`<line x1="${p.l}" x2="${W-p.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v===0?'#888':'#ddd'}" stroke-width="1"/><text x="${rtl?W-4:4}" y="${Y(v)+4}" font-size="11" fill="#777" text-anchor="${rtl?'end':'start'}" font-family="Montserrat">${Math.round(v/1e6)}M</text>`;}
+ for(const y of [1,5,10,15,20,25,30])g+=`<text x="${XX(y)}" y="${H-8}" font-size="11" fill="#777" text-anchor="middle" font-family="Montserrat">${y}</text>`;
+ svg.innerHTML=g+`<path d="${path(b.rows)}" fill="none" stroke="#c9a227" stroke-width="3"/><path d="${path(a.rows)}" fill="none" stroke="#12284a" stroke-width="3"/>`;
+ // y5 bars
+ const r5=(SC==='20'?a:b).y5; const items=[[L==='ar'?'موسم الحج':'Hajj season',r5.hajj,'#12284a'],[L==='ar'?'رمضان':'Ramadan',r5.ram,'#12284a'],[L==='ar'?'بقية السنة':'Rest of year',r5.off,'#12284a'],[L==='ar'?'الدكاكين وأخرى':'Shops & other',r5.shop+r5.oth,'#12284a'],[L==='ar'?'المصروفات التشغيلية':'Operating costs',r5.opex,'#b45309'],[L==='ar'?'الإيجار':'Rent',r5.rent,'#b45309'],[L==='ar'?'احتياطي الأثاث':'FF&E reserve',r5.ffe,'#b45309'],[L==='ar'?'صافي الربح':'Net profit',r5.np,'#2f855a']];
+ const m5=Math.max(...items.map(i=>i[1]));
+ $('#y5bars').innerHTML=`<p class="note">${L==='ar'?'الحالة المعروضة: ':'Showing: '}${SC} ${L==='ar'?'سنة':'years'}</p>`+items.map(i=>`<div class="prow"><span>${i[0]}</span><div class="pbar" style="background:#eef1f5"><i style="width:${(i[1]/m5*100).toFixed(0)}%;background:${i[2]}"></i></div><b style="text-align:end;font-family:Montserrat,sans-serif">${M_(i[1])}</b></div>`).join('');
+ // annual table
+ const rs=(SC==='20'?a:b).rows; const lab=L==='ar'?['السنة','الإيرادات','المصروفات','الإيجار','صافي الربح','الاستثمار','التدفق التراكمي']:['Year','Revenue','Op. costs','Rent','Net profit','Capex','Cumulative'];
+ const key=['y','rev','opex','rent','np','cx','cum'];
+ $('#yrtbl').innerHTML=`<tbody>`+key.map((k,i)=>`<tr><td>${lab[i]}</td>${rs.map(r=>`<td>${k==='y'?r.y:(r[k]?(r[k]/1e6).toFixed(1):'-')}</td>`).join('')}</tr>`).join('')+`</tbody>`;
+ $('#svc').innerHTML=SVC.map(s=>`<tr><td>${L==='ar'?s[0]:s[1]}</td><td class="v">${s[2]}</td></tr>`).join('');
+}
+for(const id of ['c-rent','c-capex','c-hajj','c-occ','c-adr','c-ram'])document.getElementById(id).addEventListener('input',drawPlan);
+for(const b of document.querySelectorAll('.sc'))b.addEventListener('click',()=>{SC=b.dataset.s;for(const x of document.querySelectorAll('.sc'))x.setAttribute('aria-pressed',String(x===b));drawPlan();});
+const planRO=new ResizeObserver(()=>drawPlan());
+
+const ASM=[{"sec": "أ) شروط العقد (من البروشور الاستثماري للمالك)"}, {"k": "مدة عقد الاستثمار", "a": 20, "b": 30, "u": "سنة", "s": "البروشور: 20 سنة؛ وتمدد إلى 30 سنة في حال أتم المستثمر بناء الأدوار الإضافية (إفادة المالك)"}, {"k": "سنوات بدون إيجار (فترة التشطيب)", "a": 2, "b": 2, "u": "سنة", "s": "البروشور: سنتان بدون إيجار مقابل أعمال التشطيب"}, {"k": "الإيجار السنوي للمالك", "a": 2250000, "b": 2250000, "u": "ر.س", "s": "البروشور: 2 – 2.5 مليون ر.س (غير محسوم) — المتوسط 2.25 مليون"}, {"k": "زيادة الإيجار كل 5 سنوات", "a": 0, "b": 0, "u": "%", "s": "لا توجد زيادة في البروشور — للتفاوض"}, {"sec": "ب) السعة"}, {"k": "الأدوار السكنية", "a": 10, "b": 15, "u": "دور", "s": "البروشور: 10 طوابق سكنية؛ +5 أدوار في حالة الـ30 سنة (17 دوراً حالياً ← 22 دوراً)"}, {"k": "عدد الغرف عند الافتتاح", "a": 297, "b": 297, "u": "غرفة", "s": "حصر المخطط المعتمد: 9 أدوار × 32 غرفة + 9 غرف في الأخير"}, {"k": "غرف الأدوار الإضافية", "a": 0, "b": 160, "u": "غرفة", "s": "32 غرفة لكل دور متكرر حسب المخطط"}, {"k": "سنة تشغيل الأدوار الإضافية", "a": 99, "b": 4, "u": "سنة", "s": "تُبنى الأدوار الإضافية خلال السنتين 2–3 وتُشغّل من السنة 4"}, {"k": "سعة الحجاج عند الافتتاح", "a": 1600, "b": 1600, "u": "حاج", "s": "البروشور: سعة 1,600 حاج"}, {"k": "سعة حجاج إضافية", "a": 0, "b": 800, "u": "حاج", "s": "160 حاجاً لكل دور سكني (1,600 ÷ 10 أدوار)"}, {"sec": "ج) الإيرادات (أسعار سنة الافتتاح)"}, {"k": "سعر سكن الحاج للموسم", "a": 2500, "b": 2500, "u": "ر.س/حاج", "s": "نطاق سوقي 2,000 – 7,500 ر.س للحاج حسب القرب من الحرم (غرفة مكة/جريدة الوطن)؛ تقدير متحفظ لموقع خارج المنطقة المركزية"}, {"k": "نسبة تعبئة موسم الحج", "a": 0.95, "b": 0.95, "u": "%", "s": "عقود إيواء مسبقة مع شركات تقديم الخدمة"}, {"k": "ليالي موسم رمضان", "a": 30, "b": 30, "u": "ليلة", "s": ""}, {"k": "إشغال رمضان", "a": 0.9, "b": 0.9, "u": "%", "s": "ذروة الطلب في رمضان (JLL: رمضان محرك أداء رئيسي)"}, {"k": "متوسط سعر الغرفة في رمضان", "a": 500, "b": 500, "u": "ر.س", "s": "فنادق 3 نجوم: 250 – 750 ر.س في المواسم العادية وترتفع في الذروة"}, {"k": "ليالي بقية السنة (عمرة وزيارات)", "a": 290, "b": 290, "u": "ليلة", "s": "365 − 30 رمضان − 45 فترة الحج المحجوزة"}, {"k": "إشغال بقية السنة", "a": 0.55, "b": 0.55, "u": "%", "s": "متوسط إشغال فنادق مكة 59.5% – 73% (الهيئة العامة للإحصاء/STR)؛ مخفّض لموقع خارج المركز"}, {"k": "متوسط سعر الغرفة بقية السنة", "a": 200, "b": 200, "u": "ر.س", "s": "فنادق 3 نجوم في العزيزية تبدأ من نحو 132 ر.س؛ متوسط مكة الكلي أعلى بكثير بسبب الفنادق الفاخرة"}, {"k": "إيجار الدكاكين التجارية (3)", "a": 360000, "b": 360000, "u": "ر.س/سنة", "s": "3 دكاكين على شارع الحج × 120 ألف ر.س — تقدير"}, {"k": "إيرادات أخرى (مطعم، مغسلة، نقل)", "a": 0.05, "b": 0.05, "u": "% من الغرف", "s": ""}, {"k": "نمو الأسعار السنوي", "a": 0.02, "b": 0.02, "u": "%", "s": ""}, {"k": "نسبة التشغيل — السنة 3", "a": 0.75, "b": 0.75, "u": "%", "s": "سنة الافتتاح"}, {"k": "نسبة التشغيل — السنة 4", "a": 0.9, "b": 0.9, "u": "%", "s": ""}, {"sec": "د) المصروفات التشغيلية (% من الإيرادات)"}, {"k": "الرواتب والأجور", "a": 0.22, "b": 0.22, "u": "%", "s": "HotStats: نسبة تكلفة العمالة في السعودية 22.3% (2025)"}, {"k": "الكهرباء والمياه", "a": 0.08, "b": 0.08, "u": "%", "s": "تقدير — أحمال تكييف عالية في مكة"}, {"k": "الصيانة والإصلاحات", "a": 0.04, "b": 0.04, "u": "%", "s": ""}, {"k": "العمولات والتسويق (وكلاء، منصات حجز)", "a": 0.08, "b": 0.08, "u": "%", "s": ""}, {"k": "المصاريف الإدارية والعامة", "a": 0.06, "b": 0.06, "u": "%", "s": ""}, {"k": "المستهلكات والمغسلة والضيافة", "a": 0.05, "b": 0.05, "u": "%", "s": ""}, {"k": "التراخيص والرسوم البلدية والتأمين", "a": 0.02, "b": 0.02, "u": "%", "s": ""}, {"k": "احتياطي استبدال الأثاث والمعدات", "a": 0.03, "b": 0.03, "u": "%", "s": "معيار صناعة الفنادق 3–4%"}, {"sec": "هـ) الاستثمار الرأسمالي"}, {"k": "تكلفة استكمال المبنى الحالي", "a": 35100000, "b": 35100000, "u": "ر.س", "s": "حصر الكميات POQ (تكلفة مباشرة + احتياطي 5%، قبل الضريبة). البروشور يقدّرها بـ30 مليون"}, {"k": "بناء وتشطيب الأدوار الإضافية", "a": 0, "b": 25389360, "u": "ر.س", "s": "5 أدوار × 1,410.52 م² × 3,600 ر.س/م² (هيكل + تشطيب + أنظمة + أثاث) — تقدير"}, {"k": "دراسة وتقوية إنشائية للأدوار الإضافية", "a": 0, "b": 1500000, "u": "ر.س", "s": "تحقق من قدرة الأساسات والأعمدة على تحمل 5 أدوار — شرط أساسي"}, {"k": "مصاريف ما قبل الافتتاح", "a": 1500000, "b": 1500000, "u": "ر.س", "s": "تراخيص، توظيف وتدريب، تسويق — السنة 2"}, {"k": "تجديد دوري (% من رأس المال كل 10 سنوات)", "a": 0.1, "b": 0.1, "u": "%", "s": "السنة 12 (و22 في حالة الـ30 سنة)"}, {"k": "معدل الخصم لصافي القيمة الحالية", "a": 0.1, "b": 0.1, "u": "%", "s": ""}, {"sec": "المؤشرات قبل الزكاة وضريبة الدخل والتمويل البنكي. المبنى يعود للمالك بنهاية العقد بدون قيمة متبقية للمستثمر."}];
+function drawAsm(){const t=$('#assump');if(!t)return;const H=L==='ar'?['البند','حالة 20 سنة','حالة 30 سنة','الوحدة','المصدر / الملاحظة']:['Item','20-year case','30-year case','Unit','Source / note'];
+ const f=v=>typeof v==='number'?(Math.abs(v)<1&&v!==0?(v*100).toFixed(1).replace(/\.0$/,'')+'%':v.toLocaleString('en-US',{maximumFractionDigits:2})):(v??'');
+ t.innerHTML=`<thead><tr>${H.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>`+ASM.map(r=>r.sec?`<tr><td colspan="5" style="background:var(--sand);font-weight:700;color:var(--navy)">${r.sec}</td></tr>`:`<tr><td>${r.k}</td><td class="v">${f(r.a)}</td><td class="v">${f(r.b)}</td><td>${r.u||''}</td><td class="note">${r.s}</td></tr>`).join('')+'</tbody>';}
+
+$('#lang').addEventListener('click',()=>setLang(L==='ar'?'en':'ar'));
+$('#mRoad').addEventListener('click',()=>setM('road'));$('#mAir').addEventListener('click',()=>setM('air'));$('#mTime').addEventListener('click',()=>setM('min'));
+let saved='ar';try{saved=localStorage.getItem('hotel-lang')||'ar'}catch(e){}
+setLang(saved); route();
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document.body,{childList:true,subtree:true});
+for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}
+}
+</script>
+</body>
+</html>
